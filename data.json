@@ -1,14 +1,5 @@
 {
-<<<<<<< HEAD
- "updatedAt": "2026-12-06T01:03:07.410Z",
- "videos": [
-  {
-   "id": "20261206-nalgae019",
-   "projectLookNo": 19,
-   "videoId": "CQ3NoD8mfNI",
-   "title": "도시마다 갈아입는 겨울 아우터 네 벌 코디",
-=======
- "updatedAt": "2026-12-06T00:45:16.782535Z",
+ "updatedAt": "2026-12-06T01:17:54.327786Z",
  "videos": [
   {
    "id": "20261208-nalgae028",
@@ -1297,11 +1288,10 @@
    "issueLabel": "12/7~12/13"
   },
   {
-   "id": "20261206-nalgae022",
-   "projectLookNo": 22,
-   "videoId": "bSW3spq5LAY",
-   "title": "두꺼운 겨울 니트 날씬해 보이는 앞섬 턱인 공식",
->>>>>>> jjstyle-prep
+   "id": "20261206-nalgae019",
+   "projectLookNo": 19,
+   "videoId": "CQ3NoD8mfNI",
+   "title": "도시마다 갈아입는 겨울 아우터 네 벌 코디",
    "date": "2026-12-06",
    "publishAt": "2026-12-06T10:00:00+09:00",
    "privacy": "public",
