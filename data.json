@@ -1,6 +1,1176 @@
 {
- "updatedAt": "2026-12-06T01:17:54.327786Z",
+ "updatedAt": "2026-12-06T06:03:06.505Z",
  "videos": [
+  {
+   "id": "20261206-nalgae021",
+   "projectLookNo": 21,
+   "videoId": "uLN9UiCKaUU",
+   "title": "유럽과 북촌에서 갈아입는 겨울 무스탕 코트 코디",
+   "date": "2026-12-06",
+   "publishAt": "2026-12-06T15:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-021.jpg",
+   "products": [
+    {
+     "group": "A",
+     "name": "미쏘 여성용 울블렌디드 하프코트 (네이비)",
+     "short": "네이비 하프코트",
+     "link": "https://link.coupang.com/a/jeymfo3DXM",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "퍼미에잇 쫀쫀한 스판 터틀넥 폴라티 (아이보리)",
+     "short": "아이보리 터틀넥",
+     "link": "https://link.coupang.com/a/jeymAikKE8",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "론뎅 코듀로이 밴딩 와이드 팬츠 (브라운)",
+     "short": "코듀로이 팬츠",
+     "link": "https://link.coupang.com/a/jeymX0RBds",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "여성용 클래식 밴딩 첼시 부츠 (다크브라운)",
+     "short": "첼시 앵클부츠",
+     "link": "https://link.coupang.com/a/jeynmaPMqq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "여성 데일리 소가죽 느낌 미니 크로스백 (버건디)",
+     "short": "버건디 크로스백",
+     "link": "https://link.coupang.com/a/jeynG33qWO",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "캡조아 통통 울 베레모 (베이지)",
+     "short": "베이지 베레모",
+     "link": "https://link.coupang.com/a/jeyn4ekftI",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 겨울 스웨이드 인조양털 무스탕 자켓 (카멜)",
+     "short": "카멜 무스탕",
+     "link": "https://link.coupang.com/a/jeyooDciIK",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 반폴라 기모 융털 슬림핏 골지 니트 (크림)",
+     "short": "크림 골지 니트",
+     "link": "https://link.coupang.com/a/jeyoLH1hBs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "시크걸 겨울 기모안감 레자 플리츠 롱스커트 (블랙)",
+     "short": "블랙 플리츠 스커트",
+     "link": "https://link.coupang.com/a/jeyo7AnBrE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "셀럽당 여성용 기모 신축성 롱부츠 (블랙)",
+     "short": "블랙 롱부츠",
+     "link": "https://link.coupang.com/a/jeyprPPrdA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "레트로 금속 잠금장치 보스턴 숄더백 (다크브라운)",
+     "short": "보스턴 숄더백",
+     "link": "https://link.coupang.com/a/jeypMxI64O",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "제르논 부드러운 캐시미어 머플러 (브라운)",
+     "short": "브라운 머플러",
+     "link": "https://link.coupang.com/a/jeyp7HVfd6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "CHENDA 여성 허리벨트 울혼방 겨울 롱코트 (차콜)",
+     "short": "차콜 울 롱코트",
+     "link": "https://link.coupang.com/a/jeyqsgZnvU",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "니트벨르 여성 울 100% 라운드넥 꽈배기 가디건 니트 (토프)",
+     "short": "꽈배기 가디건 니트",
+     "link": "https://link.coupang.com/a/jeyqQrdGdo",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "진마니아 여성용 본딩 기모 스판 일자 청바지 (화이트)",
+     "short": "화이트 기모 데님",
+     "link": "https://link.coupang.com/a/jeyrcDhyDc",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "Fitsme 스웨이드 기모안감 통굽 숏부츠 (베이지)",
+     "short": "스웨이드 숏부츠",
+     "link": "https://link.coupang.com/a/jeyrx9Xsey",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "JoYouth 풀 소가죽 대용량 호보백 (토프 그레이)",
+     "short": "그레이 호보백",
+     "link": "https://link.coupang.com/a/jeyrTwmkYC",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "울100 골지 니트 비니 겨울 방한 모자 (차콜)",
+     "short": "차콜 골지 비니",
+     "link": "https://link.coupang.com/a/jeysdPiM1I",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "Veoiay 여성 겨울 후드 다이아 퀼팅 스냅버튼 롱자켓 (올리브)",
+     "short": "다이아 퀼팅 롱자켓",
+     "link": "https://link.coupang.com/a/jeyszhcXAW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "APLAN 여성용 V넥 긴팔 슬림핏 울 스웨터 (오트밀)",
+     "short": "오트밀 브이넥 니트",
+     "link": "https://link.coupang.com/a/jeyHZiFkM8",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "퀸담 여성용 융기모 생지 와이드 일자핏 청바지 (인디고)",
+     "short": "인디고 기모 데님",
+     "link": "https://link.coupang.com/a/jeytli3g0O",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "셀럽당 마틴 여성용 중굽 기모 앵클부츠 (블랙)",
+     "short": "블랙 앵클부츠",
+     "link": "https://link.coupang.com/a/jeytHnhh8K",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 데일리 반달 나일론 크로스백 숄더백 (블랙)",
+     "short": "반달 크로스백",
+     "link": "https://link.coupang.com/a/jeyt2RhTdA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "데일리 무지 니트비니 모자 (아이보리)",
+     "short": "아이보리 니트 비니",
+     "link": "https://link.coupang.com/a/jeyunce0OG",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "021",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261206-nalgae019",
+   "projectLookNo": 19,
+   "videoId": "CQ3NoD8mfNI",
+   "title": "도시마다 갈아입는 겨울 아우터 네 벌 코디",
+   "date": "2026-12-06",
+   "publishAt": "2026-12-06T10:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-019.jpg",
+   "products": [
+    {
+     "group": "A",
+     "name": "르오트 알파카 울 블렌드 원버튼 롱코트 (더스티 핑크)",
+     "short": "롱코트",
+     "link": "https://link.coupang.com/a/jdIxA5wsQS",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "바디랜드 포근 스트라이프 라운드 니트 (브라운·크림)",
+     "short": "스트라이프 니트",
+     "link": "https://link.coupang.com/a/jdIzOipYmi",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "페이지플린 기모 플리츠 미디 스커트 (차콜)",
+     "short": "플리츠 스커트",
+     "link": "https://link.coupang.com/a/jdIBmq0IdE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "타니즈 루리 절개가죽 둥근코 미들힐 롱부츠 (블랙)",
+     "short": "니하이부츠",
+     "link": "https://link.coupang.com/a/jdICD690mW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "코코린느 미니멀 대용량 가죽 버킷백 (블랙)",
+     "short": "버킷백",
+     "link": "https://link.coupang.com/a/jdIEk7UOui",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "라시도 울100% 베이직 베레모 (크림)",
+     "short": "울 베레모",
+     "link": "https://link.coupang.com/a/jdIFNBrHwH",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 겨울 울 블렌드 더블 롱코트 (아이보리)",
+     "short": "더블 롱코트",
+     "link": "https://link.coupang.com/a/jdUqT8KEkC",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 케이블 꽈배기 라운드 니트 (오트밀)",
+     "short": "케이블 니트",
+     "link": "https://link.coupang.com/a/jdUq3SiMGi",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 겨울 기모 와이드 슬랙스 (다크브라운)",
+     "short": "기모 와이드 슬랙스",
+     "link": "https://link.coupang.com/a/jdUrdHqubc",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 스웨이드 미들힐 앵클부츠 (다크브라운)",
+     "short": "스웨이드 앵클부츠",
+     "link": "https://link.coupang.com/a/jdUrngJAc0",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 소프트 가죽 호보 숄더백 (카멜)",
+     "short": "가죽 호보백",
+     "link": "https://link.coupang.com/a/jdUrxnmY3w",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 골지 울 니트 비니 (그레이)",
+     "short": "골지 비니",
+     "link": "https://link.coupang.com/a/jdUrJPJvY4",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 양털 시어링 무스탕 숏 재킷 (블랙)",
+     "short": "무스탕 숏 재킷",
+     "link": "https://link.coupang.com/a/jdUrS3uzLw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 울 블렌드 목폴라 터틀넥 니트 (차콜그레이)",
+     "short": "목폴라 터틀넥",
+     "link": "https://link.coupang.com/a/jdUr2EV4Qm",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 겨울 코듀로이 세미와이드 팬츠 (아이보리)",
+     "short": "코듀로이 팬츠",
+     "link": "https://link.coupang.com/a/jdUscrfgGa",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 스퀘어토 블록힐 앵클부츠 (블랙)",
+     "short": "블록힐 앵클부츠",
+     "link": "https://link.coupang.com/a/jdUslTcgXQ",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 미니멀 소가죽 크로스백 (블랙)",
+     "short": "소가죽 크로스백",
+     "link": "https://link.coupang.com/a/jdUsvBQEEe",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 베이직 겨울 니트 비니 (블랙)",
+     "short": "니트 비니",
+     "link": "https://link.coupang.com/a/jdUDDehbQO",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 클래식 모직 싱글 롱코트 (카멜)",
+     "short": "카멜 롱코트",
+     "link": "https://link.coupang.com/a/jdUsU5E4ho",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 소프트 라운드넥 기본 니트 (버건디)",
+     "short": "버건디 니트",
+     "link": "https://link.coupang.com/a/jdUs4odPDo",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 겨울 기모 일자 슬랙스 (블랙)",
+     "short": "기모 일자 슬랙스",
+     "link": "https://link.coupang.com/a/jdUtg0NVfg",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 가죽 버클 미들부츠 (다크브라운)",
+     "short": "버클 미들부츠",
+     "link": "https://link.coupang.com/a/jdUtqpdlYH",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 클래식 소가죽 보스턴 토트백 (다크브라운)",
+     "short": "소가죽 토트백",
+     "link": "https://link.coupang.com/a/jdUtAoWCJ2",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "율샵 여성 캐시미어 머플러 롱 무지 (베이지)",
+     "short": "캐시미어 머플러",
+     "link": "https://link.coupang.com/a/jb8isGZZam",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "019",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261205-nalgae020",
+   "projectLookNo": 20,
+   "videoId": "a7L-tSP9HJg",
+   "title": "같은 코트가 달라 보이는 이유 소매 걷고 앞섬 턱인",
+   "date": "2026-12-05",
+   "publishAt": "2026-12-05T20:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-020.jpg",
+   "products": [
+    {
+     "group": "A",
+     "name": "여성 클래식 더블 트렌치코트 (카키베이지)",
+     "short": "트렌치코트",
+     "link": "https://link.coupang.com/a/h55gQGY1Tw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "행복여 사선 스티치 본딩 기모 생지 와이드 데님 (인디고)",
+     "short": "생지 와이드 데님",
+     "link": "https://link.coupang.com/a/jcsYFTGL92",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "여성 천연소가죽 화이트 로우탑 스니커즈 (화이트)",
+     "short": "화이트 스니커즈",
+     "link": "https://link.coupang.com/a/jdUDSS3kHs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "소울린느 빈티지 소프트 가죽 숄더백 (카멜 브라운)",
+     "short": "가죽 숄더백",
+     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 실키 히든버튼 셔츠 블라우스 (블랙·화이트)",
+     "short": "히든버튼 블라우스",
+     "link": "https://link.coupang.com/a/h55qKyQrsW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "가비진 여성 포근 안감 기모 핀턱 와이드 슬랙스 (아이보리·블랙·차콜·베이지)",
+     "short": "기모 핀턱 슬랙스",
+     "link": "https://link.coupang.com/a/jb8aVeb40W",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "여성 소프트 가죽 로퍼 플랫 단화 (베이지)",
+     "short": "로퍼 플랫 단화",
+     "link": "https://link.coupang.com/a/jdUuOENreC",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 골지 라운드 롱 니트 원피스 (크림 아이보리)",
+     "short": "크림 롱 니트",
+     "link": "https://link.coupang.com/a/jdUt5ZvmBE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "루스리더 여성 오버핏 울 하프코트 (초콜릿 브라운)",
+     "short": "울 하프코트",
+     "link": "https://link.coupang.com/a/jb74MYfCCq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "가비진 여성 기모 핀턱 와이드 슬랙스 (블랙)",
+     "short": "기모 핀턱 슬랙스",
+     "link": "https://link.coupang.com/a/jb8aVeb40W",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "GRNM 여성 비건레더 슬림 숄더백 (블랙)",
+     "short": "슬림 숄더백",
+     "link": "https://link.coupang.com/a/jb8feO6yDQ",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "여성 실키 히든버튼 블라우스 (화이트)",
+     "short": "히든버튼 블라우스",
+     "link": "https://link.coupang.com/a/h55qKyQrsW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "가비진 여성 기모 핀턱 와이드 슬랙스 (차콜)",
+     "short": "기모 핀턱 슬랙스",
+     "link": "https://link.coupang.com/a/jb8aVeb40W",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "루스리더 여성 오버핏 울 하프코트 (초콜릿 브라운)",
+     "short": "울 하프코트",
+     "link": "https://link.coupang.com/a/jb74MYfCCq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "여성 미니멀 노카라 라운드 자켓 (아이보리)",
+     "short": "아이보리 노카라 자켓",
+     "link": "https://link.coupang.com/a/jdUtWSYE4i",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "여성 발목 기장 중청 스트레이트 데님 팬츠 (중청)",
+     "short": "스트레이트 데님",
+     "link": "https://link.coupang.com/a/jdUugt7sm4",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "여성 화이트 가죽 페니 로퍼 단화 (화이트)",
+     "short": "화이트 페니 로퍼",
+     "link": "https://link.coupang.com/a/jdUuCiF5au",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "가비진 여성 기모 핀턱 와이드 슬랙스 (샌드베이지)",
+     "short": "기모 핀턱 슬랙스",
+     "link": "https://link.coupang.com/a/jb8aVeb40W",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "소울린느 소프트 가죽 숄더백 (다크브라운)",
+     "short": "가죽 숄더백",
+     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "율샵 여성 캐시미어 머플러 롱 무지 (베이지)",
+     "short": "캐시미어 머플러",
+     "link": "https://link.coupang.com/a/jb8isGZZam",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "020",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261205-nalgae018",
+   "projectLookNo": 18,
+   "videoId": "qUeeRdKbsAE",
+   "title": "골덴 코듀로이 재킷 하나로 끝내는 겨울 코디",
+   "date": "2026-12-05",
+   "publishAt": "2026-12-05T15:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-018.jpg",
+   "products": [
+    {
+     "name": "루어스룸 오펜 여성 코듀로이 골덴 루즈핏 하프 자켓 코트 (초콜릿 브라운)",
+     "short": "코듀로이 자켓",
+     "link": "https://link.coupang.com/a/jcsWMcZezA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "아피나르 여성용 슬림핏 터틀넥 웜업 기모 티셔츠 (블랙)",
+     "short": "터틀넥",
+     "link": "https://link.coupang.com/a/jb78APuIz6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "행복여 사선 스티치 본딩 기모 생지 와이드 데님 (인디고)",
+     "short": "생지 와이드 데님",
+     "link": "https://link.coupang.com/a/jcsYFTGL92",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "안녕릴리 여성 스웨이드 스퀘어 기모 앵클 부츠 (베이지)",
+     "short": "스웨이드 앵클부츠",
+     "link": "https://link.coupang.com/a/jbVunmOCvA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "소울린느 빈티지 소프트 가죽 숄더백 (브라운)",
+     "short": "가죽 숄더백",
+     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "여성 겨울 루즈핏 니트 비니 (베이지)",
+     "short": "골지 비니",
+     "link": "https://link.coupang.com/a/jcs0ujG46e",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "018",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261205-nalgae017",
+   "projectLookNo": 17,
+   "videoId": "YUSyaDkvZSw",
+   "title": "크림 패딩 하나면 끝나는 겨울 출근룩",
+   "date": "2026-12-05",
+   "publishAt": "2026-12-05T10:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-017.jpg",
+   "products": [
+    {
+     "name": "JLVJ 여성 겨울 보온 숏 경량패딩 후드 잠바 (아이보리)",
+     "short": "숏패딩",
+     "link": "https://link.coupang.com/a/jcq8ptkPbE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "SOSISI 여성 케이블 니트 스웨터 H41617 (크림)",
+     "short": "케이블 니트",
+     "link": "https://link.coupang.com/a/jcrbdDE7pY",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "가비진 여성용 포근 따뜻 안감 기모 핀턱 와이드 슬랙스 (아이보리)",
+     "short": "기모 와이드슬랙스",
+     "link": "https://link.coupang.com/a/jb8aVeb40W",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "착한구두 클라인 첼시 앵클부츠 BSLTR4c146 (블랙)",
+     "short": "첼시부츠",
+     "link": "https://link.coupang.com/a/jb8cW9tdnw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "엘다르 몬티나 천연 소가죽 반달 크로스백 (블랙)",
+     "short": "반달 숄더백",
+     "link": "https://link.coupang.com/a/jcrdASmQyO",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "국산비니 35color 데일리 골지 니트 (레드)",
+     "short": "골지 비니",
+     "link": "https://link.coupang.com/a/jcrhbq2hI4",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "017",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261204-nalgae016",
+   "projectLookNo": 16,
+   "videoId": "TTgy1skcvwQ",
+   "title": "서울에서 입은 겨울 하프코트 니트 코디",
+   "date": "2026-12-04",
+   "publishAt": "2026-12-04T15:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-016.jpg",
+   "products": [
+    {
+     "name": "루스리더 여성 오버핏 하이넥 빅포켓 하프 코트 RZ103 (초콜릿 브라운)",
+     "short": "하프코트",
+     "link": "https://link.coupang.com/a/jb74MYfCCq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "아피나르 여성용 슬림핏 터틀넥 웜업 기모 티셔츠 (라이트그레이·화이트·블랙)",
+     "short": "기모 터틀넥",
+     "link": "https://link.coupang.com/a/jb78APuIz6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "가비진 여성용 포근 따뜻 안감 기모 핀턱 와이드 슬랙스 (블랙·아이보리·브라운)",
+     "short": "기모 와이드슬랙스",
+     "link": "https://link.coupang.com/a/jb8aVeb40W",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "착한구두 클라인 첼시 앵클부츠 BSLTR4c146 (블랙)",
+     "short": "첼시부츠",
+     "link": "https://link.coupang.com/a/jb8cW9tdnw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "GRNM 여성 가벼운 비건레더 슬림 숄더백 (블랙)",
+     "short": "숄더백",
+     "link": "https://link.coupang.com/a/jb8feO6yDQ",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "율샵 여성 캐시미어 머플러 롱 무지 (아이보리)",
+     "short": "캐시미어 머플러",
+     "link": "https://link.coupang.com/a/jb8isGZZam",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "쪼리박스 기모 니트 비니 털모자 (블랙)",
+     "short": "니트 비니",
+     "link": "https://link.coupang.com/a/jb8lsnFJq8",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "016",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261204-nalgae015",
+   "projectLookNo": 15,
+   "videoId": "5AXYjO92BnQ",
+   "title": "서울에서 입은 겨울 무스탕 코듀로이 코디",
+   "date": "2026-12-04",
+   "publishAt": "2026-12-04T11:06:19+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-015.jpg",
+   "products": [
+    {
+     "name": "루어스룸 달링 투웨이 리버시블 양면 양털 안감 뽀글이 퍼 카라 자켓",
+     "short": "무스탕",
+     "link": "https://link.coupang.com/a/jbR3zMjyj6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "앤더데이 여성용 (기모) 포근하게 멋내기 골덴 스판 와이드팬츠 (숏/롱)",
+     "short": "골덴 와이드팬츠",
+     "link": "https://link.coupang.com/a/jbRSOx1GMe",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "[오늘출발] 엘텍몰 여성 목폴라티 여성 기모 터틀넥",
+     "short": "기모 터틀넥",
+     "link": "https://link.coupang.com/a/jbVp8muTZs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "안녕릴리 여성 스웨이드 스퀘어 기모 앵클 부츠",
+     "short": "스웨이드 앵클부츠",
+     "link": "https://link.coupang.com/a/jbVunmOCvA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "소울린느 빈티지 소프트 가죽 숄더백",
+     "short": "가죽 숄더백",
+     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "리얼가죽 컴팩트 스퀘어 숄더 토트백",
+     "short": "사각 컴팩트백",
+     "link": "https://link.coupang.com/a/jbWWmVDlIq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "이로 4컬러 얼굴작아보이는 롱 비니 여성 겨울 니트 루즈핏",
+     "short": "골지 롱비니",
+     "link": "https://link.coupang.com/a/jbWXsiwKJM",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "015",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261129-nalgae014",
+   "projectLookNo": 14,
+   "videoId": "3lwM0J2cA_I",
+   "title": "옷잘입는 멋진 중년 블랙 가죽자켓 코디",
+   "date": "2026-11-30",
+   "publishAt": "2026-11-30T06:00:00Z",
+   "privacy": "private",
+   "upcoming": false,
+   "thumb": "thumbs/3lwM0J2cA_I.jpg",
+   "products": [
+    {
+     "name": "여성 가죽 자켓 가을 겨울 패션 숏 가죽잠바 코트 라이더자켓 노마레자켓 간절기 점퍼 빅사이즈",
+     "short": "가죽자켓",
+     "link": "https://link.coupang.com/a/h29iW4v25c",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "014",
+   "issueNo": 8,
+   "issueStart": 1795964400000,
+   "issueLabel": "11/30~12/6"
+  },
+  {
+   "id": "20261021-6adf33e0",
+   "projectLookNo": 10,
+   "videoId": "1CKP3VIgbEI",
+   "title": "파리에서 입은 가을 맨투맨 머플러 코디",
+   "date": "2026-10-23",
+   "publishAt": "2026-10-23T11:00:00Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/1CKP3VIgbEI.jpg",
+   "products": [
+    {
+     "name": "티데일리 긴소매 특양면 컬러맨투맨",
+     "short": "맨투맨",
+     "link": "https://link.coupang.com/a/h1Ql5x53hQ",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "수스다 베이직 파시미나 소프트 머플러",
+     "short": "머플러",
+     "link": "https://link.coupang.com/a/h1Jaqk8Br2",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "010",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261021-5bba544e",
+   "projectLookNo": 9,
+   "videoId": "3s6ps9OHaew",
+   "title": "뉴욕에서 입은 가을 무스탕 앵클부츠 코디",
+   "date": "2026-10-23",
+   "publishAt": "2026-10-23T06:00:00Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/3s6ps9OHaew.jpg",
+   "products": [
+    {
+     "name": "루메코23 하이넥 무스탕 J-78",
+     "short": "무스탕",
+     "link": "https://link.coupang.com/a/h1JgYX6cii",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "단골언니 모어댄 쫀쫀핏 스판 앵클부츠 7cm",
+     "short": "앵클부츠",
+     "link": "https://link.coupang.com/a/h1JpGOQynk",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "009",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261020-3bebcbd8",
+   "projectLookNo": 8,
+   "videoId": "8WwJlY1tass",
+   "title": "서울에서 입은 가을 후리스와 코듀로이 팬츠 코디",
+   "date": "2026-10-22",
+   "publishAt": "2026-10-22T11:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/8WwJlY1tass.jpg",
+   "products": [
+    {
+     "name": "하바우 남녀공용 포근한 뽀글이 후리스 플리스 자켓 1P",
+     "short": "후리스",
+     "link": "https://link.coupang.com/a/hZLOBrH6K4",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "MUGIO 여성 코듀로이 골덴 와이드 팬츠",
+     "short": "코듀로이팬츠",
+     "link": "https://link.coupang.com/a/hZL5FoptZs",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "008",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261020-d80c1d4b",
+   "projectLookNo": 7,
+   "videoId": "a3SHCu5w8JU",
+   "title": "서울에서 입은 가을 터틀넥 니트와 아우터 코디",
+   "date": "2026-10-22",
+   "publishAt": "2026-10-22T06:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/a3SHCu5w8JU.jpg",
+   "products": [
+    {
+     "name": "루메코23 울 코트",
+     "short": "코트",
+     "link": "https://link.coupang.com/a/hZLLPBKGbs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "베이뮤 여성 니트 터틀넥 하이넥 목폴라",
+     "short": "터틀넥",
+     "link": "https://link.coupang.com/a/hZLNdl8URU",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "007",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261016-ee63faae",
+   "projectLookNo": 6,
+   "videoId": "RGF9qM2E92Y",
+   "title": "핫한 중년 가을 트위드자켓 와이드슬랙스 코디",
+   "date": "2026-10-21",
+   "publishAt": "2026-10-21T11:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/RGF9qM2E92Y.jpg",
+   "products": [
+    {
+     "name": "UPPERCUT 여성 라운드넥 클래식 트위드 자켓 (블랙)",
+     "short": "트위드자켓",
+     "link": "https://link.coupang.com/a/hS8jzfbWdE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "여성 사계절 링클프리 투핀턱 와이드 스판 슬랙스 (화이트)",
+     "short": "와이드슬랙스",
+     "link": "https://link.coupang.com/a/hS8J3A6ru0",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "006",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261016-9acba693",
+   "projectLookNo": 5,
+   "videoId": "hLYBQwa5HY0",
+   "title": "센스있는 중년 가을 니트 청바지 코디",
+   "date": "2026-10-21",
+   "publishAt": "2026-10-21T06:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/hLYBQwa5HY0.jpg",
+   "products": [
+    {
+     "name": "ELLE PARIS 베이직 꽈배기 니트 스웨터 (아이보리)",
+     "short": "니트",
+     "link": "https://link.coupang.com/a/hS60lUNusm",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "엘블로썸 여성 스판 와이드 히든밴드 청바지 (연청)",
+     "short": "청바지",
+     "link": "https://link.coupang.com/a/hS7VjoEpxI",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "005",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261015-8e34d904",
+   "projectLookNo": 4,
+   "videoId": "Aa9fnKgA344",
+   "title": "멋진 중년 가을 가죽자켓 맨투맨 코디",
+   "date": "2026-10-20",
+   "publishAt": "2026-10-20T11:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/Aa9fnKgA344.jpg",
+   "products": [
+    {
+     "name": "청담코코 여성 가죽자켓 오버핏 (블랙)",
+     "short": "가죽자켓",
+     "link": "https://link.coupang.com/a/hRBfrsp2ui",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "아피나르 그래픽 스웻셔츠 Manhattan 맨투맨 (네이비)",
+     "short": "맨투맨",
+     "link": "https://link.coupang.com/a/hRBvgNFH52",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "004",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261015-2928ce6b",
+   "projectLookNo": 3,
+   "videoId": "mZryC8WrcDc",
+   "title": "편안한 중년 가을 니트 데일리룩 코디",
+   "date": "2026-10-20",
+   "publishAt": "2026-10-20T06:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/mZryC8WrcDc.jpg",
+   "products": [
+    {
+     "name": "루스리더 여성 영국풍 와이드 트렌치코트 E118 (베이지)",
+     "short": "트렌치코트",
+     "link": "https://link.coupang.com/a/hRACmllcm4",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "제이지나 여성 반목 반팔 니트 니트티 (블랙)",
+     "short": "니트",
+     "link": "https://link.coupang.com/a/hRA1p4cdi0",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "003",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261014-cf8365fa",
+   "projectLookNo": 2,
+   "videoId": "qoP_g-Pdbpw",
+   "title": "꾸안꾸 중년 가을 투피스 세트 코디",
+   "date": "2026-10-19",
+   "publishAt": "2026-10-19T11:00:00.000Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/qoP_g-Pdbpw.jpg",
+   "products": [
+    {
+     "name": "vosim 여성 가을 라운드넥 크롭 집업 와이드 팬츠 투피스 세트",
+     "short": "vosim 여성 가을 라운드넥 크롭 집업 와이드 팬츠 투피스 세트",
+     "link": "https://link.coupang.com/a/hQcEqoKfJZ"
+    }
+   ],
+   "lookNo": "002",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
+  {
+   "id": "20261014-44c6b30e",
+   "projectLookNo": 1,
+   "videoId": "qHflQSHzVSQ",
+   "title": "세련된 중년 가을 가죽자켓 니트 코디",
+   "date": "2026-10-19",
+   "publishAt": "2026-10-19T06:19:10.254Z",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "thumbs/qHflQSHzVSQ.jpg",
+   "products": [
+    {
+     "name": "뮤리엘 여성용 네모 단추 포인트 레더 자켓",
+     "short": "가죽자켓",
+     "link": "https://link.coupang.com/a/hQirjvtIcK",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "name": "제이지나 여성 반팔 니트 라운드 니트티",
+     "short": "니트",
+     "link": "https://link.coupang.com/a/hQiK9GbW1s",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "001",
+   "issueNo": 2,
+   "issueStart": 1792335600000,
+   "issueLabel": "10/19~10/25"
+  },
   {
    "id": "20261208-nalgae028",
    "projectLookNo": 28,
@@ -1288,967 +2458,6 @@
    "issueLabel": "12/7~12/13"
   },
   {
-   "id": "20261206-nalgae019",
-   "projectLookNo": 19,
-   "videoId": "CQ3NoD8mfNI",
-   "title": "도시마다 갈아입는 겨울 아우터 네 벌 코디",
-   "date": "2026-12-06",
-   "publishAt": "2026-12-06T10:00:00+09:00",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "img/look-019.jpg",
-   "products": [
-    {
-     "group": "A",
-     "name": "르오트 알파카 울 블렌드 원버튼 롱코트 (더스티 핑크)",
-     "short": "롱코트",
-     "link": "https://link.coupang.com/a/jdIxA5wsQS",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "바디랜드 포근 스트라이프 라운드 니트 (브라운·크림)",
-     "short": "스트라이프 니트",
-     "link": "https://link.coupang.com/a/jdIzOipYmi",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "페이지플린 기모 플리츠 미디 스커트 (차콜)",
-     "short": "플리츠 스커트",
-     "link": "https://link.coupang.com/a/jdIBmq0IdE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "타니즈 루리 절개가죽 둥근코 미들힐 롱부츠 (블랙)",
-     "short": "니하이부츠",
-     "link": "https://link.coupang.com/a/jdICD690mW",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "코코린느 미니멀 대용량 가죽 버킷백 (블랙)",
-     "short": "버킷백",
-     "link": "https://link.coupang.com/a/jdIEk7UOui",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "라시도 울100% 베이직 베레모 (크림)",
-     "short": "울 베레모",
-     "link": "https://link.coupang.com/a/jdIFNBrHwH",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 겨울 울 블렌드 더블 롱코트 (아이보리)",
-     "short": "더블 롱코트",
-     "link": "https://link.coupang.com/a/jdUqT8KEkC",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 케이블 꽈배기 라운드 니트 (오트밀)",
-     "short": "케이블 니트",
-     "link": "https://link.coupang.com/a/jdUq3SiMGi",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 겨울 기모 와이드 슬랙스 (다크브라운)",
-     "short": "기모 와이드 슬랙스",
-     "link": "https://link.coupang.com/a/jdUrdHqubc",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 스웨이드 미들힐 앵클부츠 (다크브라운)",
-     "short": "스웨이드 앵클부츠",
-     "link": "https://link.coupang.com/a/jdUrngJAc0",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 소프트 가죽 호보 숄더백 (카멜)",
-     "short": "가죽 호보백",
-     "link": "https://link.coupang.com/a/jdUrxnmY3w",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 골지 울 니트 비니 (그레이)",
-     "short": "골지 비니",
-     "link": "https://link.coupang.com/a/jdUrJPJvY4",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 양털 시어링 무스탕 숏 재킷 (블랙)",
-     "short": "무스탕 숏 재킷",
-     "link": "https://link.coupang.com/a/jdUrS3uzLw",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 울 블렌드 목폴라 터틀넥 니트 (차콜그레이)",
-     "short": "목폴라 터틀넥",
-     "link": "https://link.coupang.com/a/jdUr2EV4Qm",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 겨울 코듀로이 세미와이드 팬츠 (아이보리)",
-     "short": "코듀로이 팬츠",
-     "link": "https://link.coupang.com/a/jdUscrfgGa",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 스퀘어토 블록힐 앵클부츠 (블랙)",
-     "short": "블록힐 앵클부츠",
-     "link": "https://link.coupang.com/a/jdUslTcgXQ",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 미니멀 소가죽 크로스백 (블랙)",
-     "short": "소가죽 크로스백",
-     "link": "https://link.coupang.com/a/jdUsvBQEEe",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 베이직 겨울 니트 비니 (블랙)",
-     "short": "니트 비니",
-     "link": "https://link.coupang.com/a/jdUDDehbQO",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 클래식 모직 싱글 롱코트 (카멜)",
-     "short": "카멜 롱코트",
-     "link": "https://link.coupang.com/a/jdUsU5E4ho",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 소프트 라운드넥 기본 니트 (버건디)",
-     "short": "버건디 니트",
-     "link": "https://link.coupang.com/a/jdUs4odPDo",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 겨울 기모 일자 슬랙스 (블랙)",
-     "short": "기모 일자 슬랙스",
-     "link": "https://link.coupang.com/a/jdUtg0NVfg",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 가죽 버클 미들부츠 (다크브라운)",
-     "short": "버클 미들부츠",
-     "link": "https://link.coupang.com/a/jdUtqpdlYH",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 클래식 소가죽 보스턴 토트백 (다크브라운)",
-     "short": "소가죽 토트백",
-     "link": "https://link.coupang.com/a/jdUtAoWCJ2",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "율샵 여성 캐시미어 머플러 롱 무지 (베이지)",
-     "short": "캐시미어 머플러",
-     "link": "https://link.coupang.com/a/jb8isGZZam",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "019",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261205-nalgae020",
-   "projectLookNo": 20,
-   "videoId": "a7L-tSP9HJg",
-   "title": "같은 코트가 달라 보이는 이유 소매 걷고 앞섬 턱인",
-   "date": "2026-12-05",
-   "publishAt": "2026-12-05T20:00:00+09:00",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "img/look-020.jpg",
-   "products": [
-    {
-     "group": "A",
-     "name": "여성 클래식 더블 트렌치코트 (카키베이지)",
-     "short": "트렌치코트",
-     "link": "https://link.coupang.com/a/h55gQGY1Tw",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "행복여 사선 스티치 본딩 기모 생지 와이드 데님 (인디고)",
-     "short": "생지 와이드 데님",
-     "link": "https://link.coupang.com/a/jcsYFTGL92",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "여성 천연소가죽 화이트 로우탑 스니커즈 (화이트)",
-     "short": "화이트 스니커즈",
-     "link": "https://link.coupang.com/a/jdUDSS3kHs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "소울린느 빈티지 소프트 가죽 숄더백 (카멜 브라운)",
-     "short": "가죽 숄더백",
-     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 실키 히든버튼 셔츠 블라우스 (블랙·화이트)",
-     "short": "히든버튼 블라우스",
-     "link": "https://link.coupang.com/a/h55qKyQrsW",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "가비진 여성 포근 안감 기모 핀턱 와이드 슬랙스 (아이보리·블랙·차콜·베이지)",
-     "short": "기모 핀턱 슬랙스",
-     "link": "https://link.coupang.com/a/jb8aVeb40W",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 소프트 가죽 로퍼 플랫 단화 (베이지)",
-     "short": "로퍼 플랫 단화",
-     "link": "https://link.coupang.com/a/jdUuOENreC",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "여성 골지 라운드 롱 니트 원피스 (크림 아이보리)",
-     "short": "크림 롱 니트",
-     "link": "https://link.coupang.com/a/jdUt5ZvmBE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "루스리더 여성 오버핏 울 하프코트 (초콜릿 브라운)",
-     "short": "울 하프코트",
-     "link": "https://link.coupang.com/a/jb74MYfCCq",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "가비진 여성 기모 핀턱 와이드 슬랙스 (블랙)",
-     "short": "기모 핀턱 슬랙스",
-     "link": "https://link.coupang.com/a/jb8aVeb40W",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "GRNM 여성 비건레더 슬림 숄더백 (블랙)",
-     "short": "슬림 숄더백",
-     "link": "https://link.coupang.com/a/jb8feO6yDQ",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 실키 히든버튼 블라우스 (화이트)",
-     "short": "히든버튼 블라우스",
-     "link": "https://link.coupang.com/a/h55qKyQrsW",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "가비진 여성 기모 핀턱 와이드 슬랙스 (차콜)",
-     "short": "기모 핀턱 슬랙스",
-     "link": "https://link.coupang.com/a/jb8aVeb40W",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "루스리더 여성 오버핏 울 하프코트 (초콜릿 브라운)",
-     "short": "울 하프코트",
-     "link": "https://link.coupang.com/a/jb74MYfCCq",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "여성 미니멀 노카라 라운드 자켓 (아이보리)",
-     "short": "아이보리 노카라 자켓",
-     "link": "https://link.coupang.com/a/jdUtWSYE4i",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "여성 발목 기장 중청 스트레이트 데님 팬츠 (중청)",
-     "short": "스트레이트 데님",
-     "link": "https://link.coupang.com/a/jdUugt7sm4",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "여성 화이트 가죽 페니 로퍼 단화 (화이트)",
-     "short": "화이트 페니 로퍼",
-     "link": "https://link.coupang.com/a/jdUuCiF5au",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "가비진 여성 기모 핀턱 와이드 슬랙스 (샌드베이지)",
-     "short": "기모 핀턱 슬랙스",
-     "link": "https://link.coupang.com/a/jb8aVeb40W",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "소울린느 소프트 가죽 숄더백 (다크브라운)",
-     "short": "가죽 숄더백",
-     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "율샵 여성 캐시미어 머플러 롱 무지 (베이지)",
-     "short": "캐시미어 머플러",
-     "link": "https://link.coupang.com/a/jb8isGZZam",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "020",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261205-nalgae018",
-   "projectLookNo": 18,
-   "videoId": "qUeeRdKbsAE",
-   "title": "골덴 코듀로이 재킷 하나로 끝내는 겨울 코디",
-   "date": "2026-12-05",
-   "publishAt": "2026-12-05T15:00:00+09:00",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "img/look-018.jpg",
-   "products": [
-    {
-     "name": "루어스룸 오펜 여성 코듀로이 골덴 루즈핏 하프 자켓 코트 (초콜릿 브라운)",
-     "short": "코듀로이 자켓",
-     "link": "https://link.coupang.com/a/jcsWMcZezA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "아피나르 여성용 슬림핏 터틀넥 웜업 기모 티셔츠 (블랙)",
-     "short": "터틀넥",
-     "link": "https://link.coupang.com/a/jb78APuIz6",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "행복여 사선 스티치 본딩 기모 생지 와이드 데님 (인디고)",
-     "short": "생지 와이드 데님",
-     "link": "https://link.coupang.com/a/jcsYFTGL92",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "안녕릴리 여성 스웨이드 스퀘어 기모 앵클 부츠 (베이지)",
-     "short": "스웨이드 앵클부츠",
-     "link": "https://link.coupang.com/a/jbVunmOCvA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "소울린느 빈티지 소프트 가죽 숄더백 (브라운)",
-     "short": "가죽 숄더백",
-     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "여성 겨울 루즈핏 니트 비니 (베이지)",
-     "short": "골지 비니",
-     "link": "https://link.coupang.com/a/jcs0ujG46e",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "018",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261205-nalgae017",
-   "projectLookNo": 17,
-   "videoId": "YUSyaDkvZSw",
-   "title": "크림 패딩 하나면 끝나는 겨울 출근룩",
-   "date": "2026-12-05",
-   "publishAt": "2026-12-05T10:00:00+09:00",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "img/look-017.jpg",
-   "products": [
-    {
-     "name": "JLVJ 여성 겨울 보온 숏 경량패딩 후드 잠바 (아이보리)",
-     "short": "숏패딩",
-     "link": "https://link.coupang.com/a/jcq8ptkPbE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "SOSISI 여성 케이블 니트 스웨터 H41617 (크림)",
-     "short": "케이블 니트",
-     "link": "https://link.coupang.com/a/jcrbdDE7pY",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "가비진 여성용 포근 따뜻 안감 기모 핀턱 와이드 슬랙스 (아이보리)",
-     "short": "기모 와이드슬랙스",
-     "link": "https://link.coupang.com/a/jb8aVeb40W",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "착한구두 클라인 첼시 앵클부츠 BSLTR4c146 (블랙)",
-     "short": "첼시부츠",
-     "link": "https://link.coupang.com/a/jb8cW9tdnw",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "엘다르 몬티나 천연 소가죽 반달 크로스백 (블랙)",
-     "short": "반달 숄더백",
-     "link": "https://link.coupang.com/a/jcrdASmQyO",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "국산비니 35color 데일리 골지 니트 (레드)",
-     "short": "골지 비니",
-     "link": "https://link.coupang.com/a/jcrhbq2hI4",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "017",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261204-nalgae016",
-   "projectLookNo": 16,
-   "videoId": "TTgy1skcvwQ",
-   "title": "서울에서 입은 겨울 하프코트 니트 코디",
-   "date": "2026-12-04",
-   "publishAt": "2026-12-04T15:00:00+09:00",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "img/look-016.jpg",
-   "products": [
-    {
-     "name": "루스리더 여성 오버핏 하이넥 빅포켓 하프 코트 RZ103 (초콜릿 브라운)",
-     "short": "하프코트",
-     "link": "https://link.coupang.com/a/jb74MYfCCq",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "아피나르 여성용 슬림핏 터틀넥 웜업 기모 티셔츠 (라이트그레이·화이트·블랙)",
-     "short": "기모 터틀넥",
-     "link": "https://link.coupang.com/a/jb78APuIz6",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "가비진 여성용 포근 따뜻 안감 기모 핀턱 와이드 슬랙스 (블랙·아이보리·브라운)",
-     "short": "기모 와이드슬랙스",
-     "link": "https://link.coupang.com/a/jb8aVeb40W",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "착한구두 클라인 첼시 앵클부츠 BSLTR4c146 (블랙)",
-     "short": "첼시부츠",
-     "link": "https://link.coupang.com/a/jb8cW9tdnw",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "GRNM 여성 가벼운 비건레더 슬림 숄더백 (블랙)",
-     "short": "숄더백",
-     "link": "https://link.coupang.com/a/jb8feO6yDQ",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "율샵 여성 캐시미어 머플러 롱 무지 (아이보리)",
-     "short": "캐시미어 머플러",
-     "link": "https://link.coupang.com/a/jb8isGZZam",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "쪼리박스 기모 니트 비니 털모자 (블랙)",
-     "short": "니트 비니",
-     "link": "https://link.coupang.com/a/jb8lsnFJq8",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "016",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261204-nalgae015",
-   "projectLookNo": 15,
-   "videoId": "5AXYjO92BnQ",
-   "title": "서울에서 입은 겨울 무스탕 코듀로이 코디",
-   "date": "2026-12-04",
-   "publishAt": "2026-12-04T11:06:19+09:00",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "img/look-015.jpg",
-   "products": [
-    {
-     "name": "루어스룸 달링 투웨이 리버시블 양면 양털 안감 뽀글이 퍼 카라 자켓",
-     "short": "무스탕",
-     "link": "https://link.coupang.com/a/jbR3zMjyj6",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "앤더데이 여성용 (기모) 포근하게 멋내기 골덴 스판 와이드팬츠 (숏/롱)",
-     "short": "골덴 와이드팬츠",
-     "link": "https://link.coupang.com/a/jbRSOx1GMe",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "[오늘출발] 엘텍몰 여성 목폴라티 여성 기모 터틀넥",
-     "short": "기모 터틀넥",
-     "link": "https://link.coupang.com/a/jbVp8muTZs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "안녕릴리 여성 스웨이드 스퀘어 기모 앵클 부츠",
-     "short": "스웨이드 앵클부츠",
-     "link": "https://link.coupang.com/a/jbVunmOCvA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "소울린느 빈티지 소프트 가죽 숄더백",
-     "short": "가죽 숄더백",
-     "link": "https://link.coupang.com/a/jbWUj9ZRhk",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "리얼가죽 컴팩트 스퀘어 숄더 토트백",
-     "short": "사각 컴팩트백",
-     "link": "https://link.coupang.com/a/jbWWmVDlIq",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "이로 4컬러 얼굴작아보이는 롱 비니 여성 겨울 니트 루즈핏",
-     "short": "골지 롱비니",
-     "link": "https://link.coupang.com/a/jbWXsiwKJM",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "015",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261129-nalgae014",
-   "projectLookNo": 14,
-   "videoId": "3lwM0J2cA_I",
-   "title": "옷잘입는 멋진 중년 블랙 가죽자켓 코디",
-   "date": "2026-11-30",
-   "publishAt": "2026-11-30T06:00:00Z",
-   "privacy": "private",
-   "upcoming": false,
-   "thumb": "thumbs/3lwM0J2cA_I.jpg",
-   "products": [
-    {
-     "name": "여성 가죽 자켓 가을 겨울 패션 숏 가죽잠바 코트 라이더자켓 노마레자켓 간절기 점퍼 빅사이즈",
-     "short": "가죽자켓",
-     "link": "https://link.coupang.com/a/h29iW4v25c",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "014",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261021-6adf33e0",
-   "projectLookNo": 10,
-   "videoId": "1CKP3VIgbEI",
-   "title": "파리에서 입은 가을 맨투맨 머플러 코디",
-   "date": "2026-10-23",
-   "publishAt": "2026-10-23T11:00:00Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/1CKP3VIgbEI.jpg",
-   "products": [
-    {
-     "name": "티데일리 긴소매 특양면 컬러맨투맨",
-     "short": "맨투맨",
-     "link": "https://link.coupang.com/a/h1Ql5x53hQ",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "수스다 베이직 파시미나 소프트 머플러",
-     "short": "머플러",
-     "link": "https://link.coupang.com/a/h1Jaqk8Br2",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "010",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261021-5bba544e",
-   "projectLookNo": 9,
-   "videoId": "3s6ps9OHaew",
-   "title": "뉴욕에서 입은 가을 무스탕 앵클부츠 코디",
-   "date": "2026-10-23",
-   "publishAt": "2026-10-23T06:00:00Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/3s6ps9OHaew.jpg",
-   "products": [
-    {
-     "name": "루메코23 하이넥 무스탕 J-78",
-     "short": "무스탕",
-     "link": "https://link.coupang.com/a/h1JgYX6cii",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "단골언니 모어댄 쫀쫀핏 스판 앵클부츠 7cm",
-     "short": "앵클부츠",
-     "link": "https://link.coupang.com/a/h1JpGOQynk",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "009",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261020-3bebcbd8",
-   "projectLookNo": 8,
-   "videoId": "8WwJlY1tass",
-   "title": "서울에서 입은 가을 후리스와 코듀로이 팬츠 코디",
-   "date": "2026-10-22",
-   "publishAt": "2026-10-22T11:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/8WwJlY1tass.jpg",
-   "products": [
-    {
-     "name": "하바우 남녀공용 포근한 뽀글이 후리스 플리스 자켓 1P",
-     "short": "후리스",
-     "link": "https://link.coupang.com/a/hZLOBrH6K4",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "MUGIO 여성 코듀로이 골덴 와이드 팬츠",
-     "short": "코듀로이팬츠",
-     "link": "https://link.coupang.com/a/hZL5FoptZs",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "008",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261020-d80c1d4b",
-   "projectLookNo": 7,
-   "videoId": "a3SHCu5w8JU",
-   "title": "서울에서 입은 가을 터틀넥 니트와 아우터 코디",
-   "date": "2026-10-22",
-   "publishAt": "2026-10-22T06:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/a3SHCu5w8JU.jpg",
-   "products": [
-    {
-     "name": "루메코23 울 코트",
-     "short": "코트",
-     "link": "https://link.coupang.com/a/hZLLPBKGbs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "베이뮤 여성 니트 터틀넥 하이넥 목폴라",
-     "short": "터틀넥",
-     "link": "https://link.coupang.com/a/hZLNdl8URU",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "007",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261016-ee63faae",
-   "projectLookNo": 6,
-   "videoId": "RGF9qM2E92Y",
-   "title": "핫한 중년 가을 트위드자켓 와이드슬랙스 코디",
-   "date": "2026-10-21",
-   "publishAt": "2026-10-21T11:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/RGF9qM2E92Y.jpg",
-   "products": [
-    {
-     "name": "UPPERCUT 여성 라운드넥 클래식 트위드 자켓 (블랙)",
-     "short": "트위드자켓",
-     "link": "https://link.coupang.com/a/hS8jzfbWdE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "여성 사계절 링클프리 투핀턱 와이드 스판 슬랙스 (화이트)",
-     "short": "와이드슬랙스",
-     "link": "https://link.coupang.com/a/hS8J3A6ru0",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "006",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261016-9acba693",
-   "projectLookNo": 5,
-   "videoId": "hLYBQwa5HY0",
-   "title": "센스있는 중년 가을 니트 청바지 코디",
-   "date": "2026-10-21",
-   "publishAt": "2026-10-21T06:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/hLYBQwa5HY0.jpg",
-   "products": [
-    {
-     "name": "ELLE PARIS 베이직 꽈배기 니트 스웨터 (아이보리)",
-     "short": "니트",
-     "link": "https://link.coupang.com/a/hS60lUNusm",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "엘블로썸 여성 스판 와이드 히든밴드 청바지 (연청)",
-     "short": "청바지",
-     "link": "https://link.coupang.com/a/hS7VjoEpxI",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "005",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261015-8e34d904",
-   "projectLookNo": 4,
-   "videoId": "Aa9fnKgA344",
-   "title": "멋진 중년 가을 가죽자켓 맨투맨 코디",
-   "date": "2026-10-20",
-   "publishAt": "2026-10-20T11:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/Aa9fnKgA344.jpg",
-   "products": [
-    {
-     "name": "청담코코 여성 가죽자켓 오버핏 (블랙)",
-     "short": "가죽자켓",
-     "link": "https://link.coupang.com/a/hRBfrsp2ui",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "아피나르 그래픽 스웻셔츠 Manhattan 맨투맨 (네이비)",
-     "short": "맨투맨",
-     "link": "https://link.coupang.com/a/hRBvgNFH52",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "004",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261015-2928ce6b",
-   "projectLookNo": 3,
-   "videoId": "mZryC8WrcDc",
-   "title": "편안한 중년 가을 니트 데일리룩 코디",
-   "date": "2026-10-20",
-   "publishAt": "2026-10-20T06:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/mZryC8WrcDc.jpg",
-   "products": [
-    {
-     "name": "루스리더 여성 영국풍 와이드 트렌치코트 E118 (베이지)",
-     "short": "트렌치코트",
-     "link": "https://link.coupang.com/a/hRACmllcm4",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "제이지나 여성 반목 반팔 니트 니트티 (블랙)",
-     "short": "니트",
-     "link": "https://link.coupang.com/a/hRA1p4cdi0",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "003",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261014-cf8365fa",
-   "projectLookNo": 2,
-   "videoId": "qoP_g-Pdbpw",
-   "title": "꾸안꾸 중년 가을 투피스 세트 코디",
-   "date": "2026-10-19",
-   "publishAt": "2026-10-19T11:00:00.000Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/qoP_g-Pdbpw.jpg",
-   "products": [
-    {
-     "name": "vosim 여성 가을 라운드넥 크롭 집업 와이드 팬츠 투피스 세트",
-     "short": "vosim 여성 가을 라운드넥 크롭 집업 와이드 팬츠 투피스 세트",
-     "link": "https://link.coupang.com/a/hQcEqoKfJZ"
-    }
-   ],
-   "lookNo": "002",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
-   "id": "20261014-44c6b30e",
-   "projectLookNo": 1,
-   "videoId": "qHflQSHzVSQ",
-   "title": "세련된 중년 가을 가죽자켓 니트 코디",
-   "date": "2026-10-19",
-   "publishAt": "2026-10-19T06:19:10.254Z",
-   "privacy": "public",
-   "upcoming": false,
-   "thumb": "thumbs/qHflQSHzVSQ.jpg",
-   "products": [
-    {
-     "name": "뮤리엘 여성용 네모 단추 포인트 레더 자켓",
-     "short": "가죽자켓",
-     "link": "https://link.coupang.com/a/hQirjvtIcK",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "name": "제이지나 여성 반팔 니트 라운드 니트티",
-     "short": "니트",
-     "link": "https://link.coupang.com/a/hQiK9GbW1s",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "001",
-   "issueNo": 2,
-   "issueStart": 1792335600000,
-   "issueLabel": "10/19~10/25"
-  },
-  {
    "id": "20261206-nalgae022",
    "projectLookNo": 22,
    "videoId": "bSW3spq5LAY",
@@ -2437,215 +2646,6 @@
     }
    ],
    "lookNo": "022",
-   "issueNo": 8,
-   "issueStart": 1795964400000,
-   "issueLabel": "11/30~12/6"
-  },
-  {
-   "id": "20261206-nalgae021",
-   "projectLookNo": 21,
-   "videoId": "uLN9UiCKaUU",
-   "title": "유럽과 북촌에서 갈아입는 겨울 무스탕 코트 코디",
-   "date": "2026-12-06",
-   "publishAt": "2026-12-06T15:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
-   "thumb": "img/look-021.jpg",
-   "products": [
-    {
-     "group": "A",
-     "name": "미쏘 여성용 울블렌디드 하프코트 (네이비)",
-     "short": "네이비 하프코트",
-     "link": "https://link.coupang.com/a/jeymfo3DXM",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "퍼미에잇 쫀쫀한 스판 터틀넥 폴라티 (아이보리)",
-     "short": "아이보리 터틀넥",
-     "link": "https://link.coupang.com/a/jeymAikKE8",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "론뎅 코듀로이 밴딩 와이드 팬츠 (브라운)",
-     "short": "코듀로이 팬츠",
-     "link": "https://link.coupang.com/a/jeymX0RBds",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "여성용 클래식 밴딩 첼시 부츠 (다크브라운)",
-     "short": "첼시 앵클부츠",
-     "link": "https://link.coupang.com/a/jeynmaPMqq",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "여성 데일리 소가죽 느낌 미니 크로스백 (버건디)",
-     "short": "버건디 크로스백",
-     "link": "https://link.coupang.com/a/jeynG33qWO",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "캡조아 통통 울 베레모 (베이지)",
-     "short": "베이지 베레모",
-     "link": "https://link.coupang.com/a/jeyn4ekftI",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 겨울 스웨이드 인조양털 무스탕 자켓 (카멜)",
-     "short": "카멜 무스탕",
-     "link": "https://link.coupang.com/a/jeyooDciIK",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "여성 반폴라 기모 융털 슬림핏 골지 니트 (크림)",
-     "short": "크림 골지 니트",
-     "link": "https://link.coupang.com/a/jeyoLH1hBs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "시크걸 겨울 기모안감 레자 플리츠 롱스커트 (블랙)",
-     "short": "블랙 플리츠 스커트",
-     "link": "https://link.coupang.com/a/jeyo7AnBrE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "셀럽당 여성용 기모 신축성 롱부츠 (블랙)",
-     "short": "블랙 롱부츠",
-     "link": "https://link.coupang.com/a/jeyprPPrdA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "레트로 금속 잠금장치 보스턴 숄더백 (다크브라운)",
-     "short": "보스턴 숄더백",
-     "link": "https://link.coupang.com/a/jeypMxI64O",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "제르논 부드러운 캐시미어 머플러 (브라운)",
-     "short": "브라운 머플러",
-     "link": "https://link.coupang.com/a/jeyp7HVfd6",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "CHENDA 여성 허리벨트 울혼방 겨울 롱코트 (차콜)",
-     "short": "차콜 울 롱코트",
-     "link": "https://link.coupang.com/a/jeyqsgZnvU",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "니트벨르 여성 울 100% 라운드넥 꽈배기 가디건 니트 (토프)",
-     "short": "꽈배기 가디건 니트",
-     "link": "https://link.coupang.com/a/jeyqQrdGdo",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "진마니아 여성용 본딩 기모 스판 일자 청바지 (화이트)",
-     "short": "화이트 기모 데님",
-     "link": "https://link.coupang.com/a/jeyrcDhyDc",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "Fitsme 스웨이드 기모안감 통굽 숏부츠 (베이지)",
-     "short": "스웨이드 숏부츠",
-     "link": "https://link.coupang.com/a/jeyrx9Xsey",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "JoYouth 풀 소가죽 대용량 호보백 (토프 그레이)",
-     "short": "그레이 호보백",
-     "link": "https://link.coupang.com/a/jeyrTwmkYC",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "울100 골지 니트 비니 겨울 방한 모자 (차콜)",
-     "short": "차콜 골지 비니",
-     "link": "https://link.coupang.com/a/jeysdPiM1I",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "Veoiay 여성 겨울 후드 다이아 퀼팅 스냅버튼 롱자켓 (올리브)",
-     "short": "다이아 퀼팅 롱자켓",
-     "link": "https://link.coupang.com/a/jeyszhcXAW",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "APLAN 여성용 V넥 긴팔 슬림핏 울 스웨터 (오트밀)",
-     "short": "오트밀 브이넥 니트",
-     "link": "https://link.coupang.com/a/jeyHZiFkM8",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "퀸담 여성용 융기모 생지 와이드 일자핏 청바지 (인디고)",
-     "short": "인디고 기모 데님",
-     "link": "https://link.coupang.com/a/jeytli3g0O",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "셀럽당 마틴 여성용 중굽 기모 앵클부츠 (블랙)",
-     "short": "블랙 앵클부츠",
-     "link": "https://link.coupang.com/a/jeytHnhh8K",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "여성 데일리 반달 나일론 크로스백 숄더백 (블랙)",
-     "short": "반달 크로스백",
-     "link": "https://link.coupang.com/a/jeyt2RhTdA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "데일리 무지 니트비니 모자 (아이보리)",
-     "short": "아이보리 니트 비니",
-     "link": "https://link.coupang.com/a/jeyunce0OG",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "021",
    "issueNo": 8,
    "issueStart": 1795964400000,
    "issueLabel": "11/30~12/6"
