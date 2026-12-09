@@ -1,6 +1,135 @@
 {
- "updatedAt": "2026-12-09T06:30:34.914Z",
+ "updatedAt": "2026-12-09T12:30:39.576Z",
  "videos": [
+  {
+   "id": "20261209-nalgae031",
+   "projectLookNo": 31,
+   "videoId": "l7AiEXF-0j8",
+   "title": "머플러 하나로 얼굴이 환해 보이는 세 가지",
+   "date": "2026-12-09",
+   "publishAt": "2026-12-09T20:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-031.jpg",
+   "products": [
+    {
+     "group": "A",
+     "name": "미쏘 여성용 울블렌디드 테일러드 롱코트 MIWJHGV0PB",
+     "short": "차콜 울 롱코트",
+     "link": "https://link.coupang.com/a/jfsIXPxZmu",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "르미나인 모헤어 머플러 목도리 겨울 도톰 빅사이즈 파시미나 스카프 숄",
+     "short": "아이보리 울 머플러",
+     "link": "https://link.coupang.com/a/jfsZXRVUke",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "더시럽 여성용 버튼 로브 데일리 롱코트 B",
+     "short": "카멜 울 롱코트",
+     "link": "https://link.coupang.com/a/jfsRo09ecC",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "레디박스 골지 니트 머플러 겨울 도톰 보온 데일리 목도리",
+     "short": "오트밀 청키 골지 머플러",
+     "link": "https://link.coupang.com/a/jfsRzEuSI0",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "노모로 고급 모조 캐시미어 머플러 울 목도리",
+     "short": "라이트그레이 롱 머플러",
+     "link": "https://link.coupang.com/a/jfsJDNMhJk",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "아이캔심플 여성용 브리티시 타탄 체크 프린지 숄",
+     "short": "브라운 체크 블랭킷 머플러",
+     "link": "https://link.coupang.com/a/jfsRJ9KFVs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "프리미엄 100% 양모 목도리 9Colors 두꺼운 방한 목도리 아웃도어 보온 멀티스카프 남녀공용",
+     "short": "버건디 울 머플러",
+     "link": "https://link.coupang.com/a/jfsZ88PMJ2",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "리끌로우 2021 울 100 체크 머플러",
+     "short": "크림 카멜 체크 머플러",
+     "link": "https://link.coupang.com/a/jfs0hvWFs4",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "G",
+     "name": "라라홀리 러블리 라운드 노카라 뽀글이 크롭 더블 자켓",
+     "short": "브라운 테디 숏자켓",
+     "link": "https://link.coupang.com/a/jfsKgy0u4a",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "G",
+     "name": "[국내생산]소프트 웨이브 슬림골지 니트 머플러 롱타이 아이보리",
+     "short": "크림 골지 롱 머플러",
+     "link": "https://link.coupang.com/a/jfsKvTuXxA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "H",
+     "name": "캐시미어머플러 26컬러 여성 패션소품 목도리 250g 스카프",
+     "short": "블러시핑크 머플러",
+     "link": "https://link.coupang.com/a/jfsKL6vEL6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "I",
+     "name": "시크힐즈 헤링본 시크 니트 머플러 12658",
+     "short": "크림그레이 헤링본 머플러",
+     "link": "https://link.coupang.com/a/jfsSf27SbQ",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "I",
+     "name": "예시카 울 블렌드 핸드메이드 더블 하프 코트 YV9HC153",
+     "short": "차콜 더블 하프코트",
+     "link": "https://link.coupang.com/a/jfsXfE7TgW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "J",
+     "name": "ASURE 여성 무지 프린지 목도리 울 혼방 8컬러",
+     "short": "라이트카멜 울 머플러",
+     "link": "https://link.coupang.com/a/jfsSBqj588",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "031",
+   "issueNo": 9,
+   "issueStart": 1796569200000,
+   "issueLabel": "12/7~12/13"
+  },
   {
    "id": "20261209-nalgae030",
    "projectLookNo": 30,
@@ -6804,135 +6933,6 @@
     }
    ],
    "lookNo": "032",
-   "issueNo": 9,
-   "issueStart": 1796569200000,
-   "issueLabel": "12/7~12/13"
-  },
-  {
-   "id": "20261209-nalgae031",
-   "projectLookNo": 31,
-   "videoId": "l7AiEXF-0j8",
-   "title": "머플러 하나로 얼굴이 환해 보이는 세 가지",
-   "date": "2026-12-09",
-   "publishAt": "2026-12-09T20:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
-   "thumb": "img/look-031.jpg",
-   "products": [
-    {
-     "group": "A",
-     "name": "미쏘 여성용 울블렌디드 테일러드 롱코트 MIWJHGV0PB",
-     "short": "차콜 울 롱코트",
-     "link": "https://link.coupang.com/a/jfsIXPxZmu",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "르미나인 모헤어 머플러 목도리 겨울 도톰 빅사이즈 파시미나 스카프 숄",
-     "short": "아이보리 울 머플러",
-     "link": "https://link.coupang.com/a/jfsZXRVUke",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "더시럽 여성용 버튼 로브 데일리 롱코트 B",
-     "short": "카멜 울 롱코트",
-     "link": "https://link.coupang.com/a/jfsRo09ecC",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "레디박스 골지 니트 머플러 겨울 도톰 보온 데일리 목도리",
-     "short": "오트밀 청키 골지 머플러",
-     "link": "https://link.coupang.com/a/jfsRzEuSI0",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "노모로 고급 모조 캐시미어 머플러 울 목도리",
-     "short": "라이트그레이 롱 머플러",
-     "link": "https://link.coupang.com/a/jfsJDNMhJk",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "아이캔심플 여성용 브리티시 타탄 체크 프린지 숄",
-     "short": "브라운 체크 블랭킷 머플러",
-     "link": "https://link.coupang.com/a/jfsRJ9KFVs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "프리미엄 100% 양모 목도리 9Colors 두꺼운 방한 목도리 아웃도어 보온 멀티스카프 남녀공용",
-     "short": "버건디 울 머플러",
-     "link": "https://link.coupang.com/a/jfsZ88PMJ2",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "리끌로우 2021 울 100 체크 머플러",
-     "short": "크림 카멜 체크 머플러",
-     "link": "https://link.coupang.com/a/jfs0hvWFs4",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "G",
-     "name": "라라홀리 러블리 라운드 노카라 뽀글이 크롭 더블 자켓",
-     "short": "브라운 테디 숏자켓",
-     "link": "https://link.coupang.com/a/jfsKgy0u4a",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "G",
-     "name": "[국내생산]소프트 웨이브 슬림골지 니트 머플러 롱타이 아이보리",
-     "short": "크림 골지 롱 머플러",
-     "link": "https://link.coupang.com/a/jfsKvTuXxA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "H",
-     "name": "캐시미어머플러 26컬러 여성 패션소품 목도리 250g 스카프",
-     "short": "블러시핑크 머플러",
-     "link": "https://link.coupang.com/a/jfsKL6vEL6",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "I",
-     "name": "시크힐즈 헤링본 시크 니트 머플러 12658",
-     "short": "크림그레이 헤링본 머플러",
-     "link": "https://link.coupang.com/a/jfsSf27SbQ",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "I",
-     "name": "예시카 울 블렌드 핸드메이드 더블 하프 코트 YV9HC153",
-     "short": "차콜 더블 하프코트",
-     "link": "https://link.coupang.com/a/jfsXfE7TgW",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "J",
-     "name": "ASURE 여성 무지 프린지 목도리 울 혼방 8컬러",
-     "short": "라이트카멜 울 머플러",
-     "link": "https://link.coupang.com/a/jfsSBqj588",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "031",
    "issueNo": 9,
    "issueStart": 1796569200000,
    "issueLabel": "12/7~12/13"
