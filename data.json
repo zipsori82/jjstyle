@@ -1,6 +1,271 @@
 {
- "updatedAt": "2026-12-09T04:11:35.883Z",
+ "updatedAt": "2026-12-09T06:30:34.914Z",
  "videos": [
+  {
+   "id": "20261209-nalgae030",
+   "projectLookNo": 30,
+   "videoId": "bRCuQByON0g",
+   "title": "여섯 벌 중 하나만 고른다면? 겨울 롱코트 워킹",
+   "date": "2026-12-09",
+   "publishAt": "2026-12-09T15:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
+   "thumb": "img/look-030.jpg",
+   "products": [
+    {
+     "group": "A",
+     "name": "①",
+     "short": "초콜릿 브라운 울 롱코트",
+     "link": "https://link.coupang.com/a/jfq4pmlI1A",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "",
+     "short": "크림 터틀넥 니트",
+     "link": "https://link.coupang.com/a/jfrf8UcLEy",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "③",
+     "short": "크림 와이드 울 슬랙스",
+     "link": "https://link.coupang.com/a/jfq4KibdTw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "",
+     "short": "블랙 포인티드 힐 앵클부츠",
+     "link": "https://link.coupang.com/a/jfr59w7HSS",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "④",
+     "short": "버건디 토트 핸드백",
+     "link": "https://link.coupang.com/a/jfq46MpqDs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "①",
+     "short": "카멜 더블 울 롱코트",
+     "link": "https://link.coupang.com/a/jfrgrXpEHs",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "",
+     "short": "블랙 골지 터틀넥",
+     "link": "https://link.coupang.com/a/jfr6kn56Em",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "",
+     "short": "블랙 새틴 미디스커트",
+     "link": "https://link.coupang.com/a/jfq5BprkZ2",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "",
+     "short": "블랙 포인티드 롱부츠",
+     "link": "https://link.coupang.com/a/jfr6uXP1KS",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "",
+     "short": "카멜 스웨이드 숄더백",
+     "link": "https://link.coupang.com/a/jfq5WYzDXw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "①④",
+     "short": "버건디 벨트 울 롱코트",
+     "link": "https://link.coupang.com/a/jfr6FLvdL2",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "",
+     "short": "아이보리 꽈배기 니트",
+     "link": "https://link.coupang.com/a/jfq6dOCO0i",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "③",
+     "short": "연청 스트레이트 청바지",
+     "link": "https://link.coupang.com/a/jfq6otL27w",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "",
+     "short": "탄 스웨이드 포인티드 앵클부츠",
+     "link": "https://link.coupang.com/a/jfscN3DysC",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "",
+     "short": "블랙 가죽 토트백",
+     "link": "https://link.coupang.com/a/jfq6XzpqjA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "①",
+     "short": "크림 울 랩 롱코트",
+     "link": "https://link.coupang.com/a/jfq673tmOO",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "②",
+     "short": "브라운 체크 머플러",
+     "link": "https://link.coupang.com/a/jfrBsJEsE0",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "",
+     "short": "오트밀 터틀넥 니트",
+     "link": "https://link.coupang.com/a/jfr65QgWuz",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "③",
+     "short": "차콜 와이드 울 슬랙스",
+     "link": "https://link.coupang.com/a/jfq7Gp1YvA",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "",
+     "short": "다크브라운 포인티드 앵클부츠",
+     "link": "https://link.coupang.com/a/jfq7RpQsWy",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "",
+     "short": "다크브라운 탑핸들백",
+     "link": "https://link.coupang.com/a/jfrg9iAIVg",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "①",
+     "short": "포레스트그린 울 롱코트",
+     "link": "https://link.coupang.com/a/jfr7gi7rcy",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "",
+     "short": "크림 라운드 니트",
+     "link": "https://link.coupang.com/a/jfq8uklN4m",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "",
+     "short": "토프 새틴 플리츠 롱스커트",
+     "link": "https://link.coupang.com/a/jfsgEpXCfY",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "",
+     "short": "다크브라운 스웨이드 롱부츠",
+     "link": "https://link.coupang.com/a/jfq8Y7dHaK",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "",
+     "short": "블랙 숄더백",
+     "link": "https://link.coupang.com/a/jfq89WhXiK",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "①",
+     "short": "블랙 오버핏 울 롱코트",
+     "link": "https://link.coupang.com/a/jfq9krvdRI",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "",
+     "short": "그레이 터틀넥 니트",
+     "link": "https://link.coupang.com/a/jfrhsHCclE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "③",
+     "short": "진청 와이드 청바지",
+     "link": "https://link.coupang.com/a/jfq9FAkOxE",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "",
+     "short": "블랙 스퀘어힐 앵클부츠",
+     "link": "https://link.coupang.com/a/jfq9QHfhee",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "④",
+     "short": "레드 미니 숄더백",
+     "link": "https://link.coupang.com/a/jfrhDgYxvE",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "030",
+   "issueNo": 9,
+   "issueStart": 1796569200000,
+   "issueLabel": "12/7~12/13"
+  },
   {
    "id": "20261209-nalgae029",
    "projectLookNo": 29,
@@ -6668,271 +6933,6 @@
     }
    ],
    "lookNo": "031",
-   "issueNo": 9,
-   "issueStart": 1796569200000,
-   "issueLabel": "12/7~12/13"
-  },
-  {
-   "id": "20261209-nalgae030",
-   "projectLookNo": 30,
-   "videoId": "bRCuQByON0g",
-   "title": "여섯 벌 중 하나만 고른다면? 겨울 롱코트 워킹",
-   "date": "2026-12-09",
-   "publishAt": "2026-12-09T15:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
-   "thumb": "img/look-030.jpg",
-   "products": [
-    {
-     "group": "A",
-     "name": "①",
-     "short": "초콜릿 브라운 울 롱코트",
-     "link": "https://link.coupang.com/a/jfq4pmlI1A",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "",
-     "short": "크림 터틀넥 니트",
-     "link": "https://link.coupang.com/a/jfrf8UcLEy",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "③",
-     "short": "크림 와이드 울 슬랙스",
-     "link": "https://link.coupang.com/a/jfq4KibdTw",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "",
-     "short": "블랙 포인티드 힐 앵클부츠",
-     "link": "https://link.coupang.com/a/jfr59w7HSS",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "A",
-     "name": "④",
-     "short": "버건디 토트 핸드백",
-     "link": "https://link.coupang.com/a/jfq46MpqDs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "①",
-     "short": "카멜 더블 울 롱코트",
-     "link": "https://link.coupang.com/a/jfrgrXpEHs",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "",
-     "short": "블랙 골지 터틀넥",
-     "link": "https://link.coupang.com/a/jfr6kn56Em",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "",
-     "short": "블랙 새틴 미디스커트",
-     "link": "https://link.coupang.com/a/jfq5BprkZ2",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "",
-     "short": "블랙 포인티드 롱부츠",
-     "link": "https://link.coupang.com/a/jfr6uXP1KS",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "B",
-     "name": "",
-     "short": "카멜 스웨이드 숄더백",
-     "link": "https://link.coupang.com/a/jfq5WYzDXw",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "①④",
-     "short": "버건디 벨트 울 롱코트",
-     "link": "https://link.coupang.com/a/jfr6FLvdL2",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "",
-     "short": "아이보리 꽈배기 니트",
-     "link": "https://link.coupang.com/a/jfq6dOCO0i",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "③",
-     "short": "연청 스트레이트 청바지",
-     "link": "https://link.coupang.com/a/jfq6otL27w",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "",
-     "short": "탄 스웨이드 포인티드 앵클부츠",
-     "link": "https://link.coupang.com/a/jfscN3DysC",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "C",
-     "name": "",
-     "short": "블랙 가죽 토트백",
-     "link": "https://link.coupang.com/a/jfq6XzpqjA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "①",
-     "short": "크림 울 랩 롱코트",
-     "link": "https://link.coupang.com/a/jfq673tmOO",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "②",
-     "short": "브라운 체크 머플러",
-     "link": "https://link.coupang.com/a/jfrBsJEsE0",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "",
-     "short": "오트밀 터틀넥 니트",
-     "link": "https://link.coupang.com/a/jfr65QgWuz",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "③",
-     "short": "차콜 와이드 울 슬랙스",
-     "link": "https://link.coupang.com/a/jfq7Gp1YvA",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "",
-     "short": "다크브라운 포인티드 앵클부츠",
-     "link": "https://link.coupang.com/a/jfq7RpQsWy",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "D",
-     "name": "",
-     "short": "다크브라운 탑핸들백",
-     "link": "https://link.coupang.com/a/jfrg9iAIVg",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "①",
-     "short": "포레스트그린 울 롱코트",
-     "link": "https://link.coupang.com/a/jfr7gi7rcy",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "",
-     "short": "크림 라운드 니트",
-     "link": "https://link.coupang.com/a/jfq8uklN4m",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "",
-     "short": "토프 새틴 플리츠 롱스커트",
-     "link": "https://link.coupang.com/a/jfsgEpXCfY",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "",
-     "short": "다크브라운 스웨이드 롱부츠",
-     "link": "https://link.coupang.com/a/jfq8Y7dHaK",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "E",
-     "name": "",
-     "short": "블랙 숄더백",
-     "link": "https://link.coupang.com/a/jfq89WhXiK",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "①",
-     "short": "블랙 오버핏 울 롱코트",
-     "link": "https://link.coupang.com/a/jfq9krvdRI",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "",
-     "short": "그레이 터틀넥 니트",
-     "link": "https://link.coupang.com/a/jfrhsHCclE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "③",
-     "short": "진청 와이드 청바지",
-     "link": "https://link.coupang.com/a/jfq9FAkOxE",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "",
-     "short": "블랙 스퀘어힐 앵클부츠",
-     "link": "https://link.coupang.com/a/jfq9QHfhee",
-     "sub": null,
-     "soldout": false
-    },
-    {
-     "group": "F",
-     "name": "④",
-     "short": "레드 미니 숄더백",
-     "link": "https://link.coupang.com/a/jfrhDgYxvE",
-     "sub": null,
-     "soldout": false
-    }
-   ],
-   "lookNo": "030",
    "issueNo": 9,
    "issueStart": 1796569200000,
    "issueLabel": "12/7~12/13"
