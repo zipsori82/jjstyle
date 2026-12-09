@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>소도리 영상 도담 (Dodam) · 공식 최종 마스터</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: radial-gradient(circle at 50% 44%, #0c142a 0%, #030409 70%);
+      font-family: 'Noto Sans KR', system-ui, sans-serif; color: #f8fafc;
+    }
+    .stage {
+      position: fixed; inset: 0;
+      display: grid; place-items: center;
+    }
+    canvas.layer {
+      position: fixed; inset: 0; width: 100%; height: 100%; display: block;
+    }
+    #avatarCanvas { z-index: 1; }
+    #orb { z-index: 2; mix-blend-mode: screen; opacity: 0.82; pointer-events: none; }
+    #waveCanvas { z-index: 3; mix-blend-mode: screen; pointer-events: none; }
+    #livingVideo { display: none; }
+
+    /* Subtle top status badge */
+    .top-pill {
+      position: fixed; top: 18px; left: 50%; transform: translateX(-50%); z-index: 20;
+      background: rgba(6, 10, 22, 0.72); backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.24); border-radius: 999px;
+      padding: 7px 16px; display: flex; align-items: center; gap: 9px; font-size: 13px; color: #cbd5e1;
+    }
+    .dot {
+      width: 9px; height: 9px; border-radius: 50%; background: #38bdf8;
+      box-shadow: 0 0 10px #38bdf8; transition: 0.2s;
+    }
+    .dot.speaking { background: #fbbf24; box-shadow: 0 0 14px #fbbf24; }
+
+    /* Sleek Bottom Control Dock */
+    .dock {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 25;
+      background: rgba(8, 13, 28, 0.84); backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.25); border-radius: 18px;
+      padding: 10px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      box-shadow: 0 18px 46px rgba(0,0,0,0.62); max-width: calc(100vw - 24px);
+    }
+    .btn {
+      background: rgba(30, 41, 59, 0.9); color: #e2e8f0; border: 1px solid rgba(148, 163, 184, 0.28);
+      padding: 8px 14px; border-radius: 11px; font-size: 13px; font-weight: 700;
+      cursor: pointer; font-family: inherit; transition: 0.16s; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn:hover { border-color: #38bdf8; color: #fff; transform: translateY(-1px); }
+    .btn.primary { background: linear-gradient(135deg, #0284c7, #4f46e5); border-color: transparent; color: #fff; }
+    .btn.active { background: linear-gradient(135deg, #f59e0b, #ea580c); border-color: transparent; color: #fff; box-shadow: 0 0 18px rgba(245,158,11,0.45); }
+    .slider-wrap {
+      display: flex; align-items: center; gap: 7px; font-size: 12px; color: #94a3b8;
+      padding: 0 6px; border-left: 1px solid rgba(148,163,184,0.2);
+    }
+    input[type="range"] { width: 84px; accent-color: #38bdf8; cursor: pointer; }
+    #fileInput { display: none; }
+    .subtitle {
+      position: fixed; bottom: 88px; left: 50%; transform: translateX(-50%); z-index: 20;
+      background: rgba(3, 6, 15, 0.72); backdrop-filter: blur(8px); border: 1px solid rgba(251,191,36,0.3);
+      color: #fef08a; padding: 7px 16px; border-radius: 12px; font-size: 14px; font-weight: 600;
+      opacity: 0; transition: opacity 0.25s; pointer-events: none; max-width: 86vw; text-align: center;
+    }
+    .subtitle.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <video id="livingVideo" src="dodam_loop.mp4" autoplay loop muted playsinline preload="auto"></video>
+    <canvas id="avatarCanvas" class="layer" aria-label="Living human portrait inside orb"></canvas>
+    <canvas id="orb" class="layer" aria-label="Animated WebGPU liquid glass orb"></canvas>
+    <canvas id="waveCanvas" class="layer" aria-label="Horizontal real-time audio wave"></canvas>
+  </div>
+
+  <div class="top-pill">
+    <span class="dot" id="stateDot"></span>
+    <span id="statusText">소도리 영상 도담 (ELDO 0원 무료 · Fola 보이스) · 대기 중</span>
+  </div>
+
+  <div class="subtitle" id="subtitleBox"></div>
+
+  <div class="dock">
+    <button class="btn primary" id="demoBtn">▶ 도담 공식 목소리 테스트</button>
+    <button class="btn" id="micBtn">🎙️ 내 마이크 연결</button>
+    <button class="btn" id="fileBtn">🎵 음성 파일 넣기</button>
+    <input type="file" id="fileInput" accept="audio/*" />
+    <div class="slider-wrap">
+      <span>구슬 빛</span>
+      <input type="range" id="glassRange" min="35" max="100" value="84" />
+    </div>
+  </div>
+
+  <script type="module">
+    const shaderSource = "// Glass Liquid — curated flow programs with an optional glass shell.\nstruct Uniforms {\n  size:           vec2<f32>,\n  time:           f32,\n  speed:          f32,\n  radius:         f32,\n  zoom:           f32,\n  warp:           f32,\n  ridgeAmt:       f32,\n  sharp:          f32,\n  shade:          f32,\n  sheen:          f32,\n  gloss:          f32,\n  shellMidAlpha:  f32,\n  shellEdgeAlpha: f32,\n  exposure:       f32,\n  style:          f32,\n  edgeSoftness:   f32,\n  edgeGlow:       f32,\n  paletteCount:   f32,\n  glassEnabled:   f32,\n  glassOpacity:   f32,\n  contourDeform:  f32,\n  bandDensity:    f32,\n  chromaticShift: f32,\n  metalScale:     f32,\n  metalStretch:   f32,\n  metalAngle:     f32,\n  metalOffset:    f32,\n  metalPhase:     f32,\n  metalEvolution: f32,\n  metalRoughness: f32,\n  metalDepth:     f32,\n  particleDensity: f32,\n  ribbonCount:     f32,\n  ribbonWidth:     f32,\n  ribbonTwist:     f32,\n  ribbonFold:      f32,\n  ribbonBreath:    f32,\n  particleSize:    f32,\n  particleBloom:   f32,\n  colorA:         vec4<f32>,\n  colorB:         vec4<f32>,\n  colorC:         vec4<f32>,\n  colorD:         vec4<f32>,\n  highlightColor: vec4<f32>,\n  shellInner:     vec4<f32>,\n  shellMid:       vec4<f32>,\n  shellEdge:      vec4<f32>,\n  sheenColor:     vec4<f32>,\n  specColor:      vec4<f32>,\n  canvasColor:    vec4<f32>,\n  glowColor:      vec4<f32>,\n  paletteStop0:    vec4<f32>,\n  paletteStop1:    vec4<f32>,\n  paletteStop2:    vec4<f32>,\n  paletteStop3:    vec4<f32>,\n  paletteStop4:    vec4<f32>,\n  paletteStop5:    vec4<f32>,\n  paletteStop6:    vec4<f32>,\n  paletteStop7:    vec4<f32>,\n  paletteStop8:    vec4<f32>,\n  paletteStop9:    vec4<f32>,\n  paletteStop10:   vec4<f32>,\n  paletteStop11:   vec4<f32>,\n};\n@group(0) @binding(0) var<uniform> u: Uniforms;\n\nfn mfEdgeD(soft: f32) -> f32 { return soft - 0.005; }\n\nfn mfEdgeGlow(col: vec3<f32>, uv: vec2<f32>, ctr: vec2<f32>, rad: f32,\n              soft: f32, glow: f32, glowRGB: vec3<f32>) -> vec3<f32> {\n  if (glow <= 0.0) { return col; }\n  let r = length(uv - ctr);\n  let outside = smoothstep(rad - max(soft, 0.0005), rad + max(soft, 0.0005), r);\n  return col + glowRGB * (glow * exp(-max(r - rad, 0.0) * 11.0) * outside);\n}\n\nconst GL_CLEAR_EA: f32 = 0.995;\nconst GL_CLEAR_EB: f32 = 1.04;\n\nfn glsOver(dst: vec3<f32>, src: vec3<f32>, a: f32) -> vec3<f32> {\n  let k = clamp(a, 0.0, 1.0);\n  return src * k + dst * (1.0 - k);\n}\n\nfn glsRefractionProfile(t: f32) -> f32 {\n  let depth = clamp(t, 0.0, 1.0);\n  let circular = sqrt(max(1.0 - (1.0 - depth) * (1.0 - depth), 0.0));\n  return 1.0 - circular;\n}\n\nfn glsHighlightLobe(normal: vec2<f32>, direction: vec2<f32>, cut: f32, power: f32) -> f32 {\n  let angular = clamp((dot(normal, direction) - cut) / max(1.0 - cut, 0.001), 0.0, 1.0);\n  return pow(angular, power);\n}\n\nfn glsContourWave(angle: f32, t: f32) -> vec2<f32> {\n  let wave = sin(angle * 3.0 + t * 0.62) * 0.52\n             + sin(angle * 5.0 - t * 0.41 + 1.7) * 0.31\n             + sin(angle * 2.0 + t * 0.23 + 3.1) * 0.17;\n  let slope = cos(angle * 3.0 + t * 0.62) * 1.56\n              + cos(angle * 5.0 - t * 0.41 + 1.7) * 1.55\n              + cos(angle * 2.0 + t * 0.23 + 3.1) * 0.34;\n  return vec2<f32>(wave, slope);\n}\n\nfn glsContourScale(uv: vec2<f32>, t: f32, amount: f32) -> f32 {\n  if (amount <= 0.0) { return 1.0; }\n  let contour = glsContourWave(atan2(uv.y, uv.x), t);\n  return 1.0 + clamp(amount, 0.0, 1.0) * 0.09 * contour.x;\n}\n\nfn glsContourNormal(uv: vec2<f32>, rad: f32, t: f32, amount: f32) -> vec2<f32> {\n  let distance = length(uv);\n  if (distance <= 0.0001) { return vec2<f32>(0.0); }\n  let radial = uv / distance;\n  let contour = glsContourWave(atan2(uv.y, uv.x), t);\n  let slope = clamp(amount, 0.0, 1.0) * 0.09 * contour.y;\n  let tangent = vec2<f32>(-radial.y, radial.x);\n  return normalize(radial - tangent * (rad * slope / distance));\n}\n\nfn glsFinishEmissionFluid(colorIn: vec3<f32>, p: vec2<f32>) -> vec3<f32> {\n  var color = colorIn;\n  if (u.glassEnabled > 0.5) {\n    color = mix(color, u.highlightColor.rgb,\n                u.shade * 0.22 * smoothstep(0.15, 1.15, dot(p, vec2<f32>(-0.32, 0.78))));\n  }\n  color = color * (1.0 - u.shade * 0.34 * smoothstep(-0.1, 1.2, dot(p, vec2<f32>(0.45, -0.62))));\n  color = color * (1.0 - u.shade * 0.22 * smoothstep(0.72, 1.08, length(p)));\n  return clamp(color, vec3<f32>(0.0), vec3<f32>(1.0));\n}\n\nfn glsSiriBand(q: vec2<f32>, drift: f32, phaseOffset: f32, amplitude: f32,\n               mainY: f32, envelope: f32, softness: f32) -> vec2<f32> {\n  let y = amplitude * envelope * sin(q.x * 1.0 + drift + phaseOffset);\n  let distanceToLine = abs(q.y - y);\n  let line = 0.018 / (sqrt(distanceToLine * distanceToLine + softness * softness) + 0.026);\n  let bandDistance = max(0.0, max(q.y - max(mainY, y), min(mainY, y) - q.y));\n  let band = 0.018 / (bandDistance + 0.075);\n  return vec2<f32>(line, band);\n}\n\nfn glsSiriFluid(p: vec2<f32>, t: f32) -> vec3<f32> {\n  // Align horizontal Siri wave directly onto the woman's lip line (p.y = -0.04)\n  let pLip = vec2<f32>(p.x, p.y + 0.04);\n  let scale = 0.74 + u.zoom * 0.34;\n  let q = pLip / scale;\n  let xNorm = q.x;\n  let envelopeBase = cos(1.57079633 * min(abs(0.9 * xNorm), 1.0));\n  let envelope = envelopeBase * envelopeBase;\n  let low = 0.5 + 0.5 * cos(t * 0.37);\n  let mid = 0.5 + 0.5 * sin(t * 0.51 + 1.2);\n  let high = 0.5 + 0.5 * cos(t * 0.73 + 2.1);\n  let drift = t * 2.4;\n  let mainAmplitude = 0.25 + u.ridgeAmt * 0.075 + low * 0.018;\n  let bandAmplitude = mainAmplitude + mid * 0.025 + high * 0.018;\n  let mainY = mainAmplitude * envelope * sin(q.x * 1.1 + drift);\n  let separation = 1.85 + u.warp * 0.2 + mid * 0.28;\n  let softness = 0.035 + (1.0 - u.ridgeAmt) * 0.018 + mid * 0.006;\n\n  let band0 = glsSiriBand(q, drift, -separation, bandAmplitude, mainY, envelope, softness);\n  let band1 = glsSiriBand(q, drift, -separation * 0.34, bandAmplitude, mainY, envelope, softness);\n  let band2 = glsSiriBand(q, drift, separation * 0.34, bandAmplitude, mainY, envelope, softness);\n  let band3 = glsSiriBand(q, drift, separation, bandAmplitude, mainY, envelope, softness);\n  let w0 = band0.x + band0.y;\n  let w1 = band1.x + band1.y;\n  let w2 = band2.x + band2.y;\n  let w3 = band3.x + band3.y;\n  let total = w0 + w1 + w2 + w3;\n  let dominant0 = w0 * w0;\n  let dominant1 = w1 * w1;\n  let dominant2 = w2 * w2;\n  let dominant3 = w3 * w3;\n  let dominantTotal = dominant0 + dominant1 + dominant2 + dominant3;\n  let spectral = (u.colorA.rgb * dominant0 + u.colorC.rgb * dominant1\n                + u.colorB.rgb * dominant2 + u.colorD.rgb * dominant3)\n                / max(dominantTotal, 0.0001);\n  let energy = (1.0 - exp(-total * 0.58)) * envelope;\n  let mainDistance = abs(q.y - mainY);\n  let whiteCore = exp(-mainDistance * mainDistance / 0.0028) * envelope;\n  var color = spectral * energy * 1.14 + u.highlightColor.rgb * whiteCore * (0.18 + 0.1 * low);\n  color = color / (vec3<f32>(1.0) + color * 0.18);\n  return glsFinishEmissionFluid(color, p);\n}\n\nfn orbGlassLiquidAnim(uv01: vec2<f32>) -> vec4<f32> {\n  let fc = vec2<f32>(uv01.x, 1.0 - uv01.y) * u.size;\n  let uv = (2.0 * fc - u.size) / max(min(u.size.x, u.size.y), 1.0);\n  let rad = max(u.radius, 0.05);\n  let t = u.time * u.speed;\n  let contourRad = rad * glsContourScale(uv, t, u.contourDeform);\n\n  if (length(uv) > contourRad * (1.01 + mfEdgeD(u.edgeSoftness))) {\n    let halo = clamp(mfEdgeGlow(vec3<f32>(0.0), uv, vec2<f32>(0.0), contourRad,\n                                u.edgeSoftness, u.edgeGlow, u.glowColor.rgb),\n                     vec3<f32>(0.0), vec3<f32>(1.0));\n    let haloAlpha = max(halo.r, max(halo.g, halo.b));\n    return vec4<f32>(halo, haloAlpha);\n  }\n\n  let p = uv / contourRad;\n  let pd = length(p);\n  let clearFa = 1.0 - smoothstep(GL_CLEAR_EA, GL_CLEAR_EB, pd);\n  let normal = glsContourNormal(uv, rad, t, u.contourDeform);\n  let edgeDepth = max(1.0 - pd, 0.0);\n  let refractionWidth = 0.015 + 0.95 * clamp(u.shellMidAlpha, 0.0, 1.0);\n  let refractionT = edgeDepth / max(refractionWidth, 0.001);\n  let refractionProfile = pow(glsRefractionProfile(refractionT), 0.68);\n  let refractionAmount = 1.6 * clamp(u.glassOpacity, 0.0, 1.0) * refractionProfile;\n  let refractedP = p - normal * refractionAmount;\n\n  var fcol = vec3<f32>(0.0);\n  if (clearFa > 0.0) {\n    let channelSplit = 0.14 * clamp(u.gloss, 0.0, 2.0) * clamp(u.glassOpacity, 0.0, 1.0) * refractionProfile;\n    let redSample = glsSiriFluid(refractedP - normal * channelSplit, t);\n    let greenSample = glsSiriFluid(refractedP, t);\n    let blueSample = glsSiriFluid(refractedP + normal * channelSplit, t);\n    fcol = vec3<f32>(redSample.r, greenSample.g, blueSample.b);\n  }\n\n  let lum = dot(fcol, vec3<f32>(0.213, 0.715, 0.072));\n  let clearSat = clamp(vec3<f32>(lum) + (fcol - vec3<f32>(lum)) * 1.22, vec3<f32>(0.0), vec3<f32>(1.0));\n  var col = clearSat * 0.95 * clearFa;\n\n  if (u.glassEnabled > 0.5) {\n    let surfaceWidth = 0.026 + 0.055 * clamp(u.shellEdgeAlpha, 0.0, 1.0);\n    let surfaceBand = (1.0 - smoothstep(0.0, surfaceWidth, edgeDepth)) * clearFa;\n    let opticalRim = pow(surfaceBand, 1.8);\n    col = glsOver(col, u.shellInner.rgb, opticalRim * u.glassOpacity * 0.48);\n\n    let coolSplit = glsHighlightLobe(normal, normalize(vec2<f32>(0.84, 0.54)), -0.32, 1.8);\n    let warmSplit = glsHighlightLobe(normal, normalize(vec2<f32>(-0.62, -0.78)), -0.28, 2.0);\n    let dispersion = opticalRim * clamp(u.gloss, 0.0, 2.0) * (0.8 + 0.8 * u.shellEdgeAlpha);\n    col = glsOver(col, u.shellMid.rgb, dispersion * coolSplit);\n    col = glsOver(col, u.shellEdge.rgb, dispersion * warmSplit);\n\n    let key = opticalRim * glsHighlightLobe(normal, normalize(vec2<f32>(-0.68, 0.73)), 0.2, 2.8) * clamp(u.sheen, 0.0, 2.0) * 1.45;\n    let fill = opticalRim * glsHighlightLobe(normal, normalize(vec2<f32>(0.74, -0.67)), 0.4, 3.6) * clamp(u.sheen, 0.0, 2.0) * 1.0;\n    col = glsOver(col, u.sheenColor.rgb, key);\n    col = glsOver(col, u.specColor.rgb, fill);\n  }\n\n  let ballA = 1.0 - smoothstep(0.99 - mfEdgeD(u.edgeSoftness), 1.01 + mfEdgeD(u.edgeSoftness), pd);\n  col = clamp(col * max(u.exposure, 0.0), vec3<f32>(0.0), vec3<f32>(1.0)) * ballA;\n  let edged = mfEdgeGlow(col, uv, vec2<f32>(0.0), contourRad, u.edgeSoftness, u.edgeGlow, u.glowColor.rgb);\n  let finalColor = clamp(edged, vec3<f32>(0.0), vec3<f32>(1.0));\n  let finalAlpha = clamp(max(finalColor.r, max(finalColor.g, finalColor.b)), 0.0, 1.0);\n  return vec4<f32>(finalColor, finalAlpha);\n}\n\nstruct VOut { @builtin(position) pos: vec4<f32>, @location(0) uv: vec2<f32>, };\n\n@vertex\nfn vs_main(@builtin(vertex_index) i: u32) -> VOut {\n  var p = array<vec2<f32>, 3>(vec2<f32>(-1.0, -1.0), vec2<f32>(3.0, -1.0), vec2<f32>(-1.0, 3.0));\n  var out: VOut;\n  out.pos = vec4<f32>(p[i], 0.0, 1.0);\n  let uv01 = (p[i] + vec2<f32>(1.0)) * 0.5;\n  out.uv = vec2<f32>(uv01.x, 1.0 - uv01.y);\n  return out;\n}\n\n@fragment\nfn fs_main(in: VOut) -> @location(0) vec4<f32> {\n  return orbGlassLiquidAnim(in.uv);\n}\n";
+
+    const stateSeeds = {
+      idle: [1,1,0,0.246,0.72,0.3384,1.664,0.24,1.98,0.12,0.28,0.24,0.18,0.18,1.36,9,0.005,0.22,0,1,0.44,0,2,0.42,0.77,0.23,65,0,0,1,0.22,0.25,0.72,5,0.42,1.25,0.55,0.3,1.2,0.7,0.71,0.65,0.45,1,0.37,0.53,0.58,1,0.60,0.39,0.54,1,0.39,0.36,0.54,1,0.71,0.77,0.82,1,1,1,1,1,0.61,0.96,1,1,0.77,0.66,1,1,0.92,0.96,1,1,0.86,0.92,1,1,0.01,0.015,0.035,1,0.42,0.41,0.56,1,0.97,0.98,1,1,0.94,0.96,0.99,1,0.88,0.93,0.98,1,0.83,0.90,0.97,1,0.73,0.84,0.95,1,0.65,0.78,0.94,1,0.53,0.69,0.92,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1],
+      thinking: [1,1,0,0.82,0.72,0.36,3.2,0.5,2.2,0.12,0.28,0.24,0.18,0.18,1.95,9,0.005,0.45,0,1,0.44,0,2,0.42,0.77,0.23,65,0,0,1,0.22,0.25,0.72,5,0.42,1.25,0.55,0.3,1.2,0.7,1,0.85,0.42,1,0.51,0.96,1,1,1,0.48,0.84,1,0.56,0.42,1,1,1,1,1,1,1,1,1,1,0.61,0.96,1,1,0.77,0.66,1,1,0.92,0.96,1,1,0.86,0.92,1,1,0.01,0.015,0.035,1,0.58,0.42,1,1,0.97,0.98,1,1,0.94,0.96,0.99,1,0.88,0.93,0.98,1,0.83,0.90,0.97,1,0.73,0.84,0.95,1,0.65,0.78,0.94,1,0.53,0.69,0.92,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1,0.44,0.62,0.91,1]
+    };
+
+    // ── Shared Real-Time Audio State ──
+    let audioBands = { low: 0, mid: 0, high: 0, all: 0 };
+    let smoothBands = { low: 0, mid: 0, high: 0, all: 0 };
+    let timeDomain = new Float32Array(128);
+    let audioMode = 'idle'; // 'idle' | 'demo' | 'mic' | 'file'
+    let audioCtx = null, analyser = null, freqBuf = null, waveBuf = null, micStream = null, fileAudioEl = null;
+
+    let state = 'idle';
+    let transitionTargetState = state;
+    let fromUniforms = new Float32Array(stateSeeds[state]);
+    let targetUniforms = new Float32Array(stateSeeds[state]);
+    const displayedUniforms = new Float32Array(stateSeeds[state]);
+    let transitionStartedAt = 0, activeTransitionDuration = 0;
+
+    function setState(nextState) {
+      if (nextState === state || !stateSeeds[nextState]) return;
+      const now = performance.now();
+      sampleTransition(now);
+      fromUniforms = new Float32Array(displayedUniforms);
+      targetUniforms = new Float32Array(stateSeeds[nextState]);
+      transitionTargetState = nextState;
+      transitionStartedAt = now;
+      activeTransitionDuration = nextState === 'thinking' ? 240 : 650;
+      state = nextState;
+      document.getElementById('stateDot').classList.toggle('speaking', nextState === 'thinking');
+    }
+
+    function sampleTransition(now) {
+      const raw = activeTransitionDuration === 0 ? 1 : Math.min(1, Math.max(0, (now - transitionStartedAt) / activeTransitionDuration));
+      const p = transitionTargetState === 'thinking' ? 1 - (1 - raw) ** 3 : raw * raw * (3 - 2 * raw);
+      for (let i = 3; i < displayedUniforms.length; i++) {
+        displayedUniforms[i] = fromUniforms[i] + (targetUniforms[i] - fromUniforms[i]) * p;
+      }
+      return displayedUniforms;
+    }
+
+    // ── 1. REAL LIVING HUMAN 8s SEAMLESS-LOOP VIDEO DRAWN IN RAZOR-SHARP CIRCLE ──
+    const avatarCanvas = document.getElementById('avatarCanvas');
+    const actx = avatarCanvas.getContext('2d');
+    const livingVideo = document.getElementById('livingVideo');
+    livingVideo.play().catch(() => {});
+
+    function drawLivingVideo(width, height) {
+      actx.clearRect(0, 0, width, height);
+      if (livingVideo.readyState < 2 || !livingVideo.videoWidth) return;
+      const cx = width * 0.5, cy = height * 0.5;
+      const orbR = Math.min(width, height) * 0.36;
+      const dia = orbR * 2;
+      const vw = livingVideo.videoWidth, vh = livingVideo.videoHeight;
+      const s = Math.max(dia / vw, dia / vh);
+      const dw = vw * s, dh = vh * s;
+      const dx = cx - dw * 0.5;
+      const dy = cy - dh * 0.50;
+
+      actx.save();
+      actx.beginPath();
+      actx.arc(cx, cy, orbR, 0, Math.PI * 2);
+      actx.clip();
+      actx.filter = `contrast(1.03) saturate(${(1.05 + smoothBands.all * 0.08).toFixed(2)}) brightness(${(1.0 + smoothBands.all * 0.08).toFixed(2)})`;
+      actx.drawImage(livingVideo, dx, dy, dw, dh);
+      actx.filter = 'none';
+
+      // Soft inner crystal depth vignette
+      const vig = actx.createRadialGradient(cx, cy, orbR * 0.68, cx, cy, orbR);
+      vig.addColorStop(0, 'rgba(3,4,9,0)');
+      vig.addColorStop(0.88, 'rgba(3,4,9,0.42)');
+      vig.addColorStop(1, 'rgba(3,4,9,0.85)');
+      actx.fillStyle = vig;
+      actx.fillRect(cx - orbR, cy - orbR, dia, dia);
+      actx.restore();
+    }
+
+    // ── 2. HORIZONTAL SHIMMERING REAL-TIME AUDIO WAVE (Center of Orb) ──
+    const waveCanvas = document.getElementById('waveCanvas');
+    const wctx = waveCanvas.getContext('2d');
+
+    function drawHorizontalWave(t, width, height) {
+      wctx.clearRect(0, 0, width, height);
+      const cx = width * 0.5, cy = height * 0.5;
+      const orbR = Math.min(width, height) * 0.36;
+
+      wctx.save();
+      wctx.beginPath();
+      wctx.arc(cx, cy, orbR * 0.985, 0, Math.PI * 2);
+      wctx.clip();
+
+      const energy = smoothBands.all;
+      const mid = smoothBands.mid;
+      const low = smoothBands.low;
+      const high = smoothBands.high;
+
+      // Subtle liquid glass outer rim highlight (ensures crystal look even on non-WebGPU browsers)
+      const rimGrad = wctx.createRadialGradient(cx, cy, orbR * 0.78, cx, cy, orbR);
+      rimGrad.addColorStop(0, 'rgba(0,0,0,0)');
+      rimGrad.addColorStop(0.84, 'rgba(96,210,255,0.08)');
+      rimGrad.addColorStop(0.96, `rgba(180,235,255,${0.26 + energy * 0.25})`);
+      rimGrad.addColorStop(1, 'rgba(255,220,160,0.42)');
+      wctx.fillStyle = rimGrad;
+      wctx.fillRect(cx - orbR, cy - orbR, orbR * 2, orbR * 2);
+
+      // Position intertwined glowing horizontal waves right across her lips!
+      const waveY = cy + orbR * 0.06;
+      const steps = 130;
+
+      // Soft dreamy luminous veil band gently kissing her lips
+      const veilH = orbR * (0.14 + energy * 0.12);
+      const veilGrad = wctx.createLinearGradient(cx, waveY - veilH, cx, waveY + veilH);
+      veilGrad.addColorStop(0, 'rgba(56, 189, 248, 0)');
+      veilGrad.addColorStop(0.35, `rgba(168, 120, 255, ${0.11 + energy * 0.16})`);
+      veilGrad.addColorStop(0.5, `rgba(120, 232, 255, ${0.18 + energy * 0.22})`);
+      veilGrad.addColorStop(0.65, `rgba(255, 210, 145, ${0.11 + energy * 0.16})`);
+      veilGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+      wctx.fillStyle = veilGrad;
+      wctx.fillRect(cx - orbR, waveY - veilH, orbR * 2, veilH * 2);
+
+      // 6 intertwined silky waves (upper + lip-center + lower overlapping layers)
+      const ribbons = [
+        { color: 'rgba(96, 232, 255, 0.34)', width: 11.0, yShift: -0.012, freq: 1.9, speed: 1.7, phase: 0.2, amp: 0.055 + mid * 0.20, blur: 22 },
+        { color: 'rgba(216, 140, 255, 0.32)', width: 10.0, yShift: 0.016, freq: 2.3, speed: -1.5, phase: 1.9, amp: 0.050 + low * 0.19, blur: 22 },
+        { color: 'rgba(96, 232, 255, 0.82)', width: 2.7, yShift: -0.008, freq: 2.2, speed: 2.3, phase: 0.0, amp: 0.058 + mid * 0.24, blur: 14 },
+        { color: 'rgba(210, 138, 255, 0.78)', width: 2.4, yShift: 0.012, freq: 2.9, speed: -1.9, phase: 1.4, amp: 0.052 + low * 0.22, blur: 14 },
+        { color: 'rgba(255, 214, 128, 0.80)', width: 2.2, yShift: 0.004, freq: 3.5, speed: 2.7, phase: 2.7, amp: 0.044 + high * 0.21, blur: 14 },
+        { color: 'rgba(255, 255, 255, 0.94)', width: 1.5, yShift: 0.0, freq: 1.7, speed: 2.0, phase: 0.6, amp: 0.032 + energy * 0.17, blur: 10 },
+      ];
+
+      ribbons.forEach((rb, rIdx) => {
+        wctx.beginPath();
+        for (let i = 0; i <= steps; i++) {
+          const u = i / steps;
+          const xNorm = (u - 0.5) * 2;
+          const env = Math.pow(Math.cos(xNorm * Math.PI * 0.5), 1.65);
+          const tdIdx = Math.min(timeDomain.length - 1, Math.floor(u * timeDomain.length));
+          const liveSample = timeDomain[tdIdx] || 0;
+          const organic = Math.sin(xNorm * rb.freq * Math.PI + t * rb.speed + rb.phase) * 0.65
+                        + Math.sin(xNorm * (rb.freq * 1.65) * Math.PI - t * (rb.speed * 0.75) + rIdx) * 0.35;
+          const yOff = (organic * rb.amp + liveSample * (0.14 + energy * 0.14)) * orbR * env;
+          const px = cx + xNorm * orbR * 0.97;
+          const py = waveY + rb.yShift * orbR + yOff;
+          if (i === 0) wctx.moveTo(px, py); else wctx.lineTo(px, py);
+        }
+        wctx.strokeStyle = rb.color;
+        wctx.lineWidth = rb.width * (width / 1100 + 0.45);
+        wctx.shadowColor = rb.color;
+        wctx.shadowBlur = rb.blur + energy * 16;
+        wctx.stroke();
+      });
+
+      wctx.restore();
+    }
+
+    // ── 3. CHAIRMAN'S EXACT WEBGPU LIQUID ORB ENGINE ──
+    const orbCanvas = document.getElementById('orb');
+    let gpuReady = false, gpuDevice = null, gpuCtx = null, gpuPipeline = null, gpuUniformBuf = null, gpuBindGroup = null;
+    const values = new Float32Array(displayedUniforms);
+    const audioRules = [[3,"all",0,0.7,5],[6,"mid",0.85,0,7],[21,"low",0.075,0,1],[10,"high",0.16,0,2],[14,"all",0,0.12,4]];
+
+    async function initWebGPU() {
+      if (!navigator.gpu) return;
+      try {
+        const adapter = await navigator.gpu.requestAdapter();
+        if (!adapter) return;
+        gpuDevice = await adapter.requestDevice();
+        gpuCtx = orbCanvas.getContext('webgpu');
+        if (!gpuCtx) return;
+        const format = navigator.gpu.getPreferredCanvasFormat();
+        gpuCtx.configure({ device: gpuDevice, format, alphaMode: 'premultiplied' });
+        const shader = gpuDevice.createShaderModule({ code: shaderSource });
+        gpuPipeline = gpuDevice.createRenderPipeline({
+          layout: 'auto',
+          vertex: { module: shader, entryPoint: 'vs_main' },
+          fragment: {
+            module: shader, entryPoint: 'fs_main',
+            targets: [{
+              format,
+              blend: {
+                color: { srcFactor: 'one', dstFactor: 'one-minus-src-alpha', operation: 'add' },
+                alpha: { srcFactor: 'one', dstFactor: 'one-minus-src-alpha', operation: 'add' },
+              },
+            }],
+          },
+          primitive: { topology: 'triangle-list' },
+        });
+        gpuUniformBuf = gpuDevice.createBuffer({ size: values.byteLength, usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST });
+        gpuBindGroup = gpuDevice.createBindGroup({ layout: gpuPipeline.getBindGroupLayout(0), entries: [{ binding: 0, resource: { buffer: gpuUniformBuf } }] });
+        gpuReady = true;
+      } catch (e) {
+        console.warn('WebGPU fallback to Canvas2D wave:', e);
+      }
+    }
+    initWebGPU();
+
+    // ── 4. AUDIO SOURCES (Real Dodam Fola Master Voice / Live Mic / Local Audio File) ──
+    const DODAM_TEST_AUDIO = 'dodam_fola_0won.wav';
+    const DODAM_TEST_SUBTITLE = '“안녕하세요, 소도리 대표님! 제주부동산 소도리 공식 AI 파트너, 도담입니다. 앞으로 복잡한 제주 부동산 실거래가와 현장 이야기를 쉽고 정확하게 함께 풀어드릴게요.”';
+
+    function stopAllAudio() {
+      audioMode = 'idle';
+      if (micStream) { micStream.getTracks().forEach(t => t.stop()); micStream = null; }
+      if (fileAudioEl) { fileAudioEl.pause(); fileAudioEl.currentTime = 0; fileAudioEl = null; }
+      document.getElementById('demoBtn').classList.remove('active');
+      document.getElementById('demoBtn').textContent = '▶ 도담 공식 목소리 테스트';
+      document.getElementById('micBtn').classList.remove('active');
+      document.getElementById('micBtn').textContent = '🎙️ 내 마이크 연결';
+      document.getElementById('subtitleBox').classList.remove('show');
+      document.getElementById('statusText').textContent = '소도리 영상 도담 (ELDO 0원 무료 · Fola 보이스) · 대기 중';
+      setState('idle');
+    }
+
+    function startDemo() {
+      if (audioMode === 'demo') { stopAllAudio(); return; }
+      stopAllAudio();
+      fileAudioEl = new Audio(DODAM_TEST_AUDIO);
+      fileAudioEl.crossOrigin = 'anonymous';
+      audioCtx = audioCtx || new AudioContext();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const src = audioCtx.createMediaElementSource(fileAudioEl);
+      analyser = audioCtx.createAnalyser();
+      analyser.fftSize = 256;
+      analyser.smoothingTimeConstant = 0.72;
+      src.connect(analyser);
+      analyser.connect(audioCtx.destination);
+      freqBuf = new Uint8Array(analyser.frequencyBinCount);
+      waveBuf = new Uint8Array(analyser.fftSize);
+      fileAudioEl.onended = () => stopAllAudio();
+      fileAudioEl.play();
+      audioMode = 'demo';
+      document.getElementById('demoBtn').classList.add('active');
+      document.getElementById('demoBtn').textContent = '⏹ 도담 목소리 중지';
+      document.getElementById('statusText').textContent = '🎙️ 도담 (ELDO 0원 무료 · Fola) 발화 중 · 실시간 음파 동기화';
+      const sub = document.getElementById('subtitleBox');
+      sub.textContent = DODAM_TEST_SUBTITLE;
+      sub.classList.add('show');
+      setState('thinking');
+    }
+
+    async function startMic() {
+      if (audioMode === 'mic') { stopAllAudio(); return; }
+      stopAllAudio();
+      try {
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        audioCtx = audioCtx || new AudioContext();
+        if (audioCtx.state === 'suspended') await audioCtx.resume();
+        const src = audioCtx.createMediaStreamSource(micStream);
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 256;
+        analyser.smoothingTimeConstant = 0.72;
+        src.connect(analyser);
+        freqBuf = new Uint8Array(analyser.frequencyBinCount);
+        waveBuf = new Uint8Array(analyser.fftSize);
+        audioMode = 'mic';
+        document.getElementById('micBtn').classList.add('active');
+        document.getElementById('micBtn').textContent = '⏹ 마이크 끄기';
+        document.getElementById('statusText').textContent = '🎙️ 실시간 마이크 연결됨 · 말씀하시면 표정과 음파가 즉시 반응합니다';
+      } catch (e) {
+        document.getElementById('statusText').textContent = '마이크 권한이 필요합니다 — 브라우저에서 허용해 주세요';
+      }
+    }
+
+    function startAudioFile(file) {
+      stopAllAudio();
+      const url = URL.createObjectURL(file);
+      fileAudioEl = new Audio(url);
+      fileAudioEl.loop = true;
+      audioCtx = audioCtx || new AudioContext();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const src = audioCtx.createMediaElementSource(fileAudioEl);
+      analyser = audioCtx.createAnalyser();
+      analyser.fftSize = 256;
+      analyser.smoothingTimeConstant = 0.72;
+      src.connect(analyser);
+      analyser.connect(audioCtx.destination);
+      freqBuf = new Uint8Array(analyser.frequencyBinCount);
+      waveBuf = new Uint8Array(analyser.fftSize);
+      fileAudioEl.play();
+      audioMode = 'file';
+      document.getElementById('statusText').textContent = '🎵 재생 중: ' + file.name + ' · 실시간 립싱크 동기화';
+      setState('thinking');
+    }
+
+    document.getElementById('demoBtn').addEventListener('click', startDemo);
+    document.getElementById('micBtn').addEventListener('click', startMic);
+    document.getElementById('fileBtn').addEventListener('click', () => document.getElementById('fileInput').click());
+    document.getElementById('fileInput').addEventListener('change', e => { if (e.target.files[0]) startAudioFile(e.target.files[0]); });
+    document.getElementById('glassRange').addEventListener('input', e => { orbCanvas.style.opacity = (Number(e.target.value) / 100).toFixed(2); });
+
+    // External API compatibility
+    window.liquidOrb = Object.freeze({
+      getState: () => state,
+      setState,
+      setAudioBands: (b = {}) => {
+        audioBands = { low: b.low || 0, mid: b.mid || 0, high: b.high || 0, all: b.all || 0 };
+      }
+    });
+
+    // ── 5. MAIN 60FPS ANIMATION LOOP ──
+    let lastFrameAt = null, motionPhase = 0;
+    let nextBlinkAt = performance.now() + 2600, blinkVal = 0;
+
+    function updateAudioBands(t) {
+      if ((audioMode === 'mic' || audioMode === 'file' || audioMode === 'demo') && analyser) {
+        analyser.getByteFrequencyData(freqBuf);
+        analyser.getByteTimeDomainData(waveBuf);
+        const avg = (s, e) => { let sum = 0; for (let i = s; i < e; i++) sum += freqBuf[i]; return sum / ((e - s) * 255); };
+        const low = Math.min(1, avg(1, 10) * 1.45);
+        const mid = Math.min(1, avg(10, 38) * 1.85);
+        const high = Math.min(1, avg(38, 90) * 2.1);
+        const all = Math.min(1, (low * 0.35 + mid * 0.5 + high * 0.35) * 1.25);
+        audioBands = { low, mid, high, all };
+        for (let i = 0; i < timeDomain.length; i++) {
+          timeDomain[i] = (waveBuf[Math.floor(i * waveBuf.length / timeDomain.length)] - 128) / 128;
+        }
+        setState(all > 0.08 ? 'thinking' : 'idle');
+      } else if (audioMode === 'demo' && demoSpeaking) {
+        // Natural Korean speech syllable rhythm (4.2 Hz ~ 7.5 Hz syllables with micro pauses)
+        const phrase = Math.max(0, Math.sin(t * 1.35) * 0.55 + 0.52);
+        const syl = Math.pow(Math.abs(Math.sin(t * 5.8 + Math.sin(t * 2.1) * 1.3)), 0.75);
+        const emph = 0.5 + 0.5 * Math.sin(t * 2.7 + 0.8);
+        const all = Math.min(1, phrase * syl * 0.92);
+        audioBands = {
+          low: Math.min(1, all * (0.72 + 0.28 * Math.sin(t * 3.1))),
+          mid: Math.min(1, all * (0.95 + 0.25 * emph)),
+          high: Math.min(1, all * (0.55 + 0.45 * Math.abs(Math.cos(t * 8.4)))),
+          all
+        };
+        for (let i = 0; i < timeDomain.length; i++) {
+          const u = i / timeDomain.length;
+          timeDomain[i] = Math.sin(u * 16 + t * 12) * all * 0.45 + Math.sin(u * 31 - t * 9) * audioBands.high * 0.25;
+        }
+      } else {
+        audioBands = { low: 0, mid: 0, high: 0, all: 0 };
+        for (let i = 0; i < timeDomain.length; i++) timeDomain[i] *= 0.86;
+      }
+
+      // Smooth attack / release for natural organic facial & wave motion
+      for (const k of ['low', 'mid', 'high', 'all']) {
+        const rate = audioBands[k] > smoothBands[k] ? 0.34 : 0.14;
+        smoothBands[k] += (audioBands[k] - smoothBands[k]) * rate;
+      }
+    }
+
+    function frame(now) {
+      const t = now * 0.001;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const width = Math.max(1, Math.floor(window.innerWidth * dpr));
+      const height = Math.max(1, Math.floor(window.innerHeight * dpr));
+
+      [avatarCanvas, orbCanvas, waveCanvas].forEach(c => {
+        if (c.width !== width || c.height !== height) { c.width = width; c.height = height; }
+      });
+
+      updateAudioBands(t);
+      drawLivingVideo(width, height);
+
+      // 2) Render WebGPU Liquid Orb
+      if (gpuReady) {
+        values.set(sampleTransition(now));
+        const frameDelta = lastFrameAt === null ? 0 : Math.min(0.1, Math.max(0, (now - lastFrameAt) / 1000));
+        lastFrameAt = now;
+        for (const [index, band, additive, proportional, ceiling] of audioRules) {
+          const level = smoothBands[band] * 0.85;
+          if (!level) continue;
+          values[index] = Math.min(Math.max(ceiling, values[index]), values[index] * (1 + proportional * level) + additive * level);
+        }
+        motionPhase += frameDelta * Math.max(values[3], 0);
+        values[0] = width;
+        values[1] = height;
+        values[2] = motionPhase / Math.max(values[3], 0.001);
+        gpuDevice.queue.writeBuffer(gpuUniformBuf, 0, values);
+        const encoder = gpuDevice.createCommandEncoder();
+        const pass = encoder.beginRenderPass({
+          colorAttachments: [{
+            view: gpuCtx.getCurrentTexture().createView(),
+            clearValue: { r: 0, g: 0, b: 0, a: 0 },
+            loadOp: 'clear', storeOp: 'store',
+          }],
+        });
+        pass.setPipeline(gpuPipeline);
+        pass.setBindGroup(0, gpuBindGroup);
+        pass.draw(3);
+        pass.end();
+        gpuDevice.queue.submit([encoder.finish()]);
+      }
+
+      // 3) Render silky center horizontal audio wave
+      drawHorizontalWave(t, width, height);
+
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  </script>
+</body>
+</html>
