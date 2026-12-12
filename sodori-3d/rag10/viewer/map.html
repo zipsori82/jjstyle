@@ -90,6 +90,7 @@ footer b{color:#111;font-weight:500;letter-spacing:.06em}
 @media (max-width:700px){#leg,footer .hint{display:none}h1{font-size:21px}}
 </style>
 <script src="../data/map.js"></script>
+<script src="../data/map_state.js"></script>
 <script>/* state (받은 묶음, 내 자료) before the map is built: 내 자료 become points */(function(){var m=/[?&]state=([^&#]*)/.exec(location.search);if(!m)return;var s;try{s=decodeURIComponent(m[1])}catch(e){s=m[1]}document.write('<script src="'+s.replace(/"/g,'%22')+'"><\/script>')})();</script>
 </head>
 <body>
@@ -334,7 +335,7 @@ function doHover(){if(dragging||fly){tip.style.display='none';return}
  tip.style.display='block';var tw=tip.offsetWidth,th=tip.offsetHeight,x=mX+16,y=mY+14;if(x+tw>W-8)x=mX-tw-12;if(y+th>H-8)y=mY-th-10;
  tip.style.left=x+'px';tip.style.top=y+'px'}
 function safeId(s){return String(s).replace(/[^A-Za-z0-9._-]/g,'_').replace(/_+/g,'_').replace(/^_+|_+$/g,'')}
-function fileUrl(p){if(/^file:\/\//i.test(p))return p.replace(/\/+$/,'');p=String(p).replace(/\\/g,'/').replace(/\/+$/,'');if(/^[A-Za-z]:/.test(p))p='/'+p;
+function fileUrl(p){if(/^(file|https?):\/\//i.test(p)||/^\//.test(p))return p.replace(/\/+$/,'');p=String(p).replace(/\\/g,'/').replace(/\/+$/,'');if(/^[A-Za-z]:/.test(p))p='/'+p;
  return 'file://'+encodeURI(p).replace(/#/g,'%23').replace(/\?/g,'%3F')}
 var card=$('card'),img=$('ci'),np=$('np'),curCmd='';
 img.onload=function(){img.style.display='block';np.style.display='none'};
