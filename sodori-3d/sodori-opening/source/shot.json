@@ -1,0 +1,70 @@
+{
+ "name": "sodori-opening",
+ "title": "Commercial autumn miniature opening — 부동산 소도리",
+ "titleKo": "부동산 소도리 상업용 3D 오프닝 미니어처",
+ "prompt": "Commercial-quality opening video for Real Estate Sodori: gold plinth, olive-green wooden storefront with glowing gold sign, sunlit reflective silver road, streetlamp, parked car, queue of people waiting outside the door, lush green grass and trees in the background, two birds flying at staggered times, camera slowly orbiting.",
+ "promptKo": "부동산 소도리 가게 상업용 오프닝 영상. 금색 받침 위 맑은 가을 하늘 미니어처 거리, 금색 간판, 은색 도로, 가로등, 세워 둔 차, 문 밖 대기 줄 사람들, 배경 푸른 잔디와 나무, 시간차로 날아다니는 새 두 마리, 천천히 도는 카메라.",
+ "tags": [
+  "shop",
+  "real-estate",
+  "diorama",
+  "miniature",
+  "autumn",
+  "gold",
+  "sign",
+  "commercial"
+ ],
+ "base": {
+  "what": "Adapted from CONNECT AI LAB 02-night-shop (MIT), originally inspired by JiaYang-BUAA/blender-code-dioramas (MIT)",
+  "license": "MIT",
+  "url": "https://github.com/JiaYang-BUAA/blender-code-dioramas"
+ },
+ "render": {
+  "size": [
+   1920,
+   1080
+  ],
+  "fps": 24,
+  "seconds": 6,
+  "samples": 96,
+  "engine": "cycles",
+  "motion_blur": true,
+  "shutter": 0.45
+ },
+ "steps": [
+  {
+   "use": "scene/script",
+   "id": "diorama",
+   "file": "scene.py",
+   "args": {
+    "sign": "부동산 소도리",
+    "sub": "JEJU REAL ESTATE · 소도리",
+    "blade": "소도리"
+   },
+   "subject": "plinth"
+  },
+  {
+   "use": "camera/orbit",
+   "target": [
+    "plinth",
+    "tower",
+    "sign"
+   ],
+   "fill": 0.85,
+   "az": -40,
+   "el": 18,
+   "degrees": 38,
+   "lens": 58,
+   "fstop": 3.2
+  },
+  {
+   "use": "look/color",
+   "view": "AgX",
+   "look": "Medium High Contrast",
+   "exposure": 0.1
+  }
+ ],
+ "vertical": {
+  "fill": 1.3
+ }
+}

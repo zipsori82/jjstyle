@@ -1,0 +1,21 @@
+{
+  "what": "10-second architectural showcase of the Nordic Olive Timber & Brass Building: starts at hero 3/4 front-right elevation showcasing the facade, flowerbed, parked sedan and tall birch tree, then smoothly orbits and rises to reveal both rooftop 1F and 2F 3D floor-plan models clearly.",
+  "fps": 24,
+  "frames": 240,
+  "width": 1920,
+  "height": 1080,
+  "curves": {
+    "orbit": [[0.0, 0.0], [10.0, 1.0]],
+    "elevate": [[0.0, 0.0], [3.5, 0.35], [7.5, 0.92], [10.0, 1.0]]
+  },
+  "camera": {
+    "radius": 19.5,
+    "height_start": 10.2,
+    "height_end": 21.5,
+    "lens_mm": 58,
+    "look_at_start": [-0.3, 0.0, 4.3],
+    "look_at_end": [-1.2, 0.0, 5.8],
+    "start_deg": -48,
+    "sweep_deg": -58
+  }
+}

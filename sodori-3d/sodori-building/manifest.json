@@ -1,0 +1,169 @@
+{
+  "name": "Nordic Olive Timber & Brass Building with Rooftop 1F & 2F Floor Plans",
+  "glb": "sodori-building.glb",
+  "root": "SODORI_BUILDING",
+  "total_triangles": 94408,
+  "sections": [
+    {
+      "id": "10_plinth",
+      "order": 0,
+      "label": "기단 · 보도 · 차도",
+      "en": "Plinth & Site",
+      "objects": 5,
+      "triangles": 4992,
+      "explode_blender": [
+        0.0,
+        0.0,
+        -0.8
+      ],
+      "bounds_min": [
+        -8.0,
+        -6.0,
+        0.0
+      ],
+      "bounds_max": [
+        8.0,
+        6.0,
+        0.92
+      ]
+    },
+    {
+      "id": "20_building_shell",
+      "order": 1,
+      "label": "2층 올리브 목조 외벽 & 황동 트림",
+      "en": "Building Shell",
+      "objects": 20,
+      "triangles": 7668,
+      "explode_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_min": [
+        -6.5,
+        -3.5,
+        0.92
+      ],
+      "bounds_max": [
+        2.5,
+        3.5,
+        7.56
+      ]
+    },
+    {
+      "id": "30_facade_openings",
+      "order": 2,
+      "label": "전면 문 · 창문 · 목재 화단",
+      "en": "Facade & Flowerbed",
+      "objects": 26,
+      "triangles": 10576,
+      "explode_blender": [
+        0.0,
+        -2.2,
+        0.0
+      ],
+      "bounds_min": [
+        -5.75,
+        -4.25,
+        0.92
+      ],
+      "bounds_max": [
+        2.25,
+        -3.41,
+        6.45
+      ]
+    },
+    {
+      "id": "40_plan_1f",
+      "order": 3,
+      "label": "지붕 1층 3D 도면",
+      "en": "1F Floor Plan",
+      "objects": 18,
+      "triangles": 11036,
+      "explode_blender": [
+        -1.2,
+        0.0,
+        2.4
+      ],
+      "bounds_min": [
+        -5.6,
+        -2.5,
+        7.32
+      ],
+      "bounds_max": [
+        -2.3,
+        2.5,
+        8.62
+      ]
+    },
+    {
+      "id": "50_plan_2f",
+      "order": 4,
+      "label": "지붕 2층 3D 도면",
+      "en": "2F Floor Plan",
+      "objects": 17,
+      "triangles": 10896,
+      "explode_blender": [
+        1.2,
+        0.0,
+        2.4
+      ],
+      "bounds_min": [
+        -1.7,
+        -2.5,
+        7.32
+      ],
+      "bounds_max": [
+        1.6,
+        2.5,
+        8.62
+      ]
+    },
+    {
+      "id": "60_car",
+      "order": 5,
+      "label": "박스형 노르딕 세단",
+      "en": "Nordic Sedan",
+      "objects": 9,
+      "triangles": 20948,
+      "explode_blender": [
+        1.8,
+        -1.0,
+        0.0
+      ],
+      "bounds_min": [
+        5.504,
+        -3.76,
+        0.8
+      ],
+      "bounds_max": [
+        7.396,
+        0.66,
+        2.215
+      ]
+    },
+    {
+      "id": "70_tree",
+      "order": 6,
+      "label": "긴 자작나무",
+      "en": "Silver Birch Tree",
+      "objects": 4,
+      "triangles": 28292,
+      "explode_blender": [
+        1.8,
+        1.2,
+        0.0
+      ],
+      "bounds_min": [
+        3.157,
+        1.609,
+        0.92
+      ],
+      "bounds_max": [
+        5.933,
+        4.483,
+        10.712
+      ]
+    }
+  ]
+}

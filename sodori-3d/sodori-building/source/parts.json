@@ -1,0 +1,208 @@
+{
+  "name": "Nordic Olive Timber & Brass Building with Rooftop 1F/2F Floor Plans, Flowerbed, Boxy Sedan, and Tall Birch Tree",
+  "version": "v2, after parts inspector (review/parts-check.md): fixed flowerbed/window clearance, raised entry_step & front_door to z=1.12, seated front frames to y=[-3.50,-3.41], tightened birch branches (r_max_local=1.05, cluster_radius_max=0.22), eliminated coplanar overlaps in 10_plinth and 20_building_shell, added car_side_mirrors & wheel-arch specs, and supplied exact coordinates for all rear openings and 1F/2F rooftop floor-plan partitions.",
+  "source": "Written from concepts/c8.png and orthographic flat views in views/{hero,front,side,top,rear}.png. Where views disagree, THIS FILE wins.",
+  "units": "metres",
+  "root": "SODORI_BUILDING",
+  "axis": "Z",
+  "origin_height": 0.0,
+  "tolerance": 0.005,
+  "conventions": {
+    "root_space": "+X is right (toward sidewalk, parked sedan, and tall birch tree); -Y is front (main facade faces -Y); +Z is up with floor at z = 0.0.",
+    "angles": "Counter-clockwise in XY plane from +X when viewed from +Z.",
+    "symmetry": "Asymmetric site layout: main building occupies x in [-6.50, 2.50], y in [-3.50, 3.50]; paved sidewalk occupies x in [2.50, 5.20]; recessed driveway occupies x in [5.20, 8.00] at z = 0.80. Rooftop 1F and 2F floor plans share identical outer footprints (3.30 m x 5.00 m each, 0.60 m gap centered at x = -2.00) with distinct interior room layouts."
+  },
+  "bounds": {
+    "min": [-8.0, -6.0, 0.0],
+    "max": [8.0, 6.0, 11.2]
+  },
+  "stations": {
+    "floor": 0.0,
+    "plinth_core_top": 0.79,
+    "driveway_top": 0.80,
+    "sidewalk_top": 0.92,
+    "building_base": 0.92,
+    "interior_floor_1": 1.12,
+    "floor_1_top": 4.12,
+    "roof_slab_bottom": 7.12,
+    "roof_deck": 7.32,
+    "parapet_top": 7.56,
+    "plans_top": 8.62,
+    "tree_top": 10.85
+  },
+  "views": {
+    "hero_34": {"dir": [0.75, -1.0, 0.55], "zoom": 1.15, "focus": [-0.5, 0.0, 4.2]},
+    "plans_top": {"dir": [0.05, -0.35, 1.0], "zoom": 1.45, "focus": [-2.0, 0.0, 7.9]},
+    "facade_front": {"dir": [0.0, -1.0, 0.15], "zoom": 1.35, "focus": [-2.0, -3.5, 3.5]},
+    "car_tree": {"dir": [0.85, -0.85, 0.35], "zoom": 1.45, "focus": [5.4, 0.5, 3.2]}
+  },
+  "shot_only_parts": {
+    "80_set": "Clean architectural studio seamless cyclorama backdrop and warm daylight softbox rig (shot mode only).",
+    "90_shot": "10-second 24fps (240 frames) slow cinematic orbit camera showcasing facade, flowerbed, car & tall birch tree, then rising smoothly to reveal the rooftop 1F and 2F floor plans."
+  },
+  "parts": {
+    "10_plinth": {
+      "what": "Architectural display plinth base, stepped concrete curb, paved sidewalk strip on the right with tree-pit cutout, and lowered driveway deck.",
+      "envelope": {
+        "min": [-8.0, -6.0, 0.0],
+        "max": [8.0, 6.0, 0.92]
+      },
+      "material": "light-grey architectural concrete plinth, pale stone paving tiles, dark granite tree-pit border",
+      "attaches_to": [],
+      "items": [
+        {"id": "plinth_core", "x": [-8.0, 8.0], "y": [-6.0, 6.0], "z": [0.0, 0.79], "note": "Main rectangular architectural plinth block; top strictly at z = 0.79 with 0.02 m bottom/side bevels."},
+        {"id": "left_deck", "x": [-8.0, 2.50], "y": [-6.0, 6.0], "z": [0.79, 0.92], "note": "Upper building & apron pad sitting on plinth_core; top at sidewalk_top z = 0.92."},
+        {"id": "sidewalk_pavers", "x": [2.50, 5.20], "y": [-6.0, 6.0], "z": [0.79, 0.92], "cutout": {"x": [3.35, 4.35], "y": [2.35, 3.35]}, "note": "Modular concrete paving tiles along right side of building with explicit 1.00 m x 1.00 m cutout for tree_pit_frame; curb drops to 0.80 at x = 5.20."},
+        {"id": "tree_pit_frame", "x": [3.35, 4.35], "y": [2.35, 3.35], "z": [0.79, 0.92], "border_width": 0.05, "note": "Dark granite 1.00 m x 1.00 m square border frame centered at (3.85, 2.85) inside sidewalk_pavers cutout, flush at z = 0.92."},
+        {"id": "driveway_strip", "x": [5.20, 8.0], "y": [-6.0, 6.0], "z": [0.79, 0.80], "note": "0.01 m smooth concrete driveway finish layer sitting on plinth_core; top strictly at driveway_top z = 0.80."}
+      ]
+    },
+    "20_building_shell": {
+      "what": "Two-story Nordic olive-green horizontal timber cladding building shell, concrete plinth strip, non-overlapping brass corner/belt/roof trims, right-side & rear openings, interior floors/walls, and flat roof deck with low parapet.",
+      "envelope": {
+        "min": [-6.50, -3.50, 0.92],
+        "max": [2.50, 3.50, 7.56]
+      },
+      "material": "olive-green horizontal timber cladding, brushed brass trim strips, pale concrete foundation, matte grey roof membrane, warm oak window frames, clear glass",
+      "attaches_to": ["10_plinth"],
+      "items": [
+        {"id": "foundation_strip", "x": [-6.48, 2.48], "y": [-3.48, 3.48], "z": [0.92, 1.12], "note": "0.20 m tall pale concrete base plinth sitting flush on 10_plinth at z = 0.92."},
+        {"id": "main_walls", "x": [-6.46, 2.46], "y": [-3.46, 3.46], "z": [1.12, 7.12], "wall_thickness": 0.24, "note": "Two-story olive-green structural wall shell (ends cleanly at z = 7.12 under roof_deck_slab) with recessed openings cut out for all front, right, and rear doors/windows."},
+        {"id": "clapboard_slats_1f", "count": 15, "z": [1.14, 4.04], "pitch": 0.193, "depth": 0.02, "note": "15 horizontal timber siding boards on 1F extending to x in [-6.48, 2.48], y in [-3.48, 3.48], trimmed cleanly around openings and stopping below brass_belt_trim (4.07)."},
+        {"id": "clapboard_slats_2f", "count": 16, "z": [4.19, 7.23], "pitch": 0.190, "depth": 0.02, "note": "16 horizontal timber siding boards on 2F extending to x in [-6.48, 2.48], y in [-3.48, 3.48], starting above brass_belt_trim (4.17) and stopping below brass_roof_fascia (7.26)."},
+        {"id": "brass_corner_posts", "count": 8, "width": 0.08, "z_ranges": [[1.12, 4.07], [4.17, 7.26]], "note": "4 corners x 2 vertical segments (1F and 2F) of brushed brass corner trim strips at (-6.46/-3.46, 2.46/-3.46, 2.46/3.46, -6.46/3.46), zero overlap with belt trim or fascia."},
+        {"id": "brass_belt_trim", "x": [-6.50, 2.50], "y": [-3.50, 3.50], "z": [4.07, 4.17], "band_thickness": 0.02, "note": "Hollow 0.02 m thick perimeter brushed brass belt band wrapping outer wall faces (inner face at [-6.48, 2.48] x [-3.48, 3.48])."},
+        {"id": "brass_roof_fascia", "x": [-6.50, 2.50], "y": [-3.50, 3.50], "z": [7.26, 7.38], "band_thickness": 0.02, "note": "Hollow 0.02 m thick perimeter brushed brass cornice band wrapping outer parapet/slab face (inner face at [-6.48, 2.48] x [-3.48, 3.48])."},
+        {"id": "roof_deck_slab", "x": [-6.46, 2.46], "y": [-3.46, 3.46], "z": [7.12, 7.32], "note": "0.20 m thick flat pale-grey roof deck resting squarely on main_walls (z=7.12); top strictly at roof_deck z = 7.32."},
+        {"id": "roof_parapet", "x": [-6.48, 2.48], "y": [-3.48, 3.48], "z": [7.32, 7.56], "wall_thickness": 0.18, "note": "0.24 m tall olive-green perimeter parapet wall enclosing the roof well (inner clear opening x in [-6.30, 2.30], y in [-3.30, 3.30]); sits flush inside brass_roof_fascia."},
+        {"id": "right_side_windows", "count": 3, "x": [2.41, 2.50], "openings": [
+          {"id": "rw_gf", "y": [-2.60, -0.40], "z": [1.38, 3.68]},
+          {"id": "rw_2f_front", "y": [-2.40, -0.80], "z": [4.75, 6.45]},
+          {"id": "rw_2f_rear", "y": [0.60, 2.20], "z": [4.75, 6.45]}
+        ], "note": "3 oak-framed mullioned windows on right facade (x = 2.46)."},
+        {"id": "rear_windows_and_door", "count": 7, "y": [3.41, 3.50], "openings": [
+          {"id": "rear_gf_w1", "x": [-5.60, -3.50], "z": [1.38, 3.68]},
+          {"id": "rear_gf_w2", "x": [-2.70, -1.90], "z": [1.38, 3.68]},
+          {"id": "rear_gf_door", "x": [-0.90, 0.30], "z": [1.12, 3.68]},
+          {"id": "rear_2f_w1", "x": [-5.60, -3.50], "z": [4.75, 6.45]},
+          {"id": "rear_2f_w2", "x": [-2.70, -1.90], "z": [4.75, 6.45]},
+          {"id": "rear_2f_w3", "x": [-0.90, 0.90], "z": [4.75, 6.45]},
+          {"id": "rear_2f_w4", "x": [1.20, 2.15], "z": [4.75, 6.45]}
+        ], "note": "7 oak-framed rear openings (2 GF windows, 1 GF glazed door, 4 2F windows) matching views/rear.png."},
+        {"id": "interior_shell", "x": [-6.22, 2.22], "y": [-3.22, 3.22], "z": [1.12, 7.12], "note": "Warm wood interior floor slabs at z=1.12 and z=4.12 plus dark recessed interior walls so glass windows show realistic depth."}
+      ]
+    },
+    "30_facade_openings": {
+      "what": "Front facade glazed entrance door, entry step, two large mullioned ground-floor shopfront windows, three second-floor windows, and built-in wooden flowerbed with greenery and small blooms.",
+      "envelope": {
+        "min": [-6.50, -4.30, 0.92],
+        "max": [2.50, -3.41, 7.32]
+      },
+      "material": "warm oak timber frames, brushed brass door handle, clear window glass, slatted cedar planter box, dark potting soil, varied green foliage and subtle cream/yellow blooms",
+      "attaches_to": ["10_plinth", "20_building_shell"],
+      "items": [
+        {"id": "entry_step", "x": [-5.75, -4.15], "y": [-4.05, -3.48], "z": [0.92, 1.12], "note": "Pale concrete entrance threshold step resting on 10_plinth, top flush with interior_floor_1 (1.12) and front_door bottom."},
+        {"id": "front_door", "x": [-5.60, -4.30], "y": [-3.50, -3.41], "z": [1.12, 3.68], "note": "Glazed warm oak entrance door with transom light, side lite, and brushed brass vertical handle; seats 0.05 m into main_walls (-3.46)."},
+        {"id": "gf_window_left", "x": [-3.55, -0.85], "y": [-3.50, -3.41], "z": [1.38, 3.68], "note": "Large 2.70 m wide mullioned ground-floor shopfront window (3x2 grid oak mullions + clear glass); clears wooden_flowerbed top (1.36) by 0.02 m."},
+        {"id": "gf_window_right", "x": [-0.55, 2.15], "y": [-3.50, -3.41], "z": [1.38, 3.68], "note": "Large 2.70 m wide mullioned ground-floor shopfront window matching left window; clears wooden_flowerbed top (1.36) by 0.02 m."},
+        {"id": "uf_windows", "count": 3, "x_ranges": [[-5.60, -4.30], [-2.95, -1.15], [0.25, 2.05]], "y": [-3.50, -3.41], "z": [4.75, 6.45], "note": "Three oak-framed second-floor windows with vertical mullions and sills."},
+        {"id": "wooden_flowerbed", "x": [-3.65, 2.25], "y": [-4.25, -3.48], "z": [0.92, 1.36], "note": "Built-in horizontal slatted cedar planter box sitting on 10_plinth (0.92), flush against foundation_strip/clapboard at y = -3.48, top at 1.36 (0.02 m below GF window sills)."},
+        {"id": "flowerbed_plants", "x": [-3.55, 2.15], "y": [-4.18, -3.54], "z": [1.32, 2.02], "count": 18, "note": "Layered miniature leafy shrubs, herbs, and small white/gold blossoms rooted in soil (1.32), clearing window glass/frames (y >= -3.50) by 0.04 m."}
+      ]
+    },
+    "40_plan_1f": {
+      "what": "Left rooftop 3D architectural floor-plan model (1st floor): cream-birch base tray, outer walls with window/door cutouts, interior room partitions with exact coordinates, open door leaves, and miniature stairwell.",
+      "envelope": {
+        "min": [-5.60, -2.50, 7.32],
+        "max": [-2.30, 2.50, 8.62]
+      },
+      "material": "pale birch plywood floorplate, matte cream architectural model-board walls, warm oak miniature window/door trims",
+      "attaches_to": ["20_building_shell"],
+      "items": [
+        {"id": "plan1_base", "x": [-5.60, -2.30], "y": [-2.50, 2.50], "z": [7.32, 7.44], "note": "3.30 m x 5.00 m x 0.12 m birch base slab sitting flush on roof_deck z = 7.32."},
+        {"id": "plan1_outer_walls", "x": [-5.60, -2.30], "y": [-2.50, 2.50], "z": [7.44, 8.62], "wall_thickness": 0.12, "cutouts": [
+          {"wall": "front", "x": [-5.30, -4.15], "z": [7.68, 8.58]},
+          {"wall": "front", "x": [-3.75, -2.60], "z": [7.68, 8.58]},
+          {"wall": "rear", "x": [-5.25, -4.35], "z": [7.68, 8.58]},
+          {"wall": "rear", "x": [-3.55, -2.65], "z": [7.68, 8.58]}
+        ], "note": "1.18 m tall cutaway perimeter walls with 4 crisp window cutouts."},
+        {"id": "plan1_partitions", "count": 6, "z": [7.44, 8.58], "wall_thickness": 0.08, "segments": [
+          {"id": "p1_south_cross", "x": [-5.48, -2.42], "y": [-0.68, -0.60], "door_gap_x": [-4.25, -3.65]},
+          {"id": "p1_north_cross", "x": [-5.48, -2.42], "y": [0.86, 0.94], "door_gap_x": [-4.40, -3.80]},
+          {"id": "p1_north_split", "x": [-4.02, -3.94], "y": [0.94, 2.38]},
+          {"id": "p1_west_service", "x": [-4.44, -4.36], "y": [-0.60, 0.86], "door_gap_y": [0.05, 0.55]},
+          {"id": "p1_west_sub", "x": [-5.48, -4.44], "y": [0.10, 0.18]},
+          {"id": "p1_stair_wall", "x": [-3.38, -3.30], "y": [-0.45, 0.86]}
+        ], "note": "6 orthogonal interior partition walls dividing front lounge, west utility/WC, central hall, stairwell bay, and 2 rear rooms."},
+        {"id": "plan1_stairwell", "x": [-3.30, -2.42], "y": [-0.45, 0.82], "z": [7.44, 8.35], "steps": 9, "note": "Miniature birch-wood staircase with 9 crisp risers inside the right-middle stairwell bay."},
+        {"id": "plan1_trims_doors", "count": 7, "z": [7.44, 8.48], "note": "4 oak window frames on perimeter cutouts + 3 angled miniature open door leaves at the 3 interior door gaps."}
+      ]
+    },
+    "50_plan_2f": {
+      "what": "Right rooftop 3D architectural floor-plan model (2nd floor): cream-birch base tray, outer walls with window cutouts, central landing & 4 rooms with exact coordinates, open door leaves, and stairwell opening.",
+      "envelope": {
+        "min": [-1.70, -2.50, 7.32],
+        "max": [1.60, 2.50, 8.62]
+      },
+      "material": "pale birch plywood floorplate, matte cream architectural model-board walls, warm oak miniature window/door trims",
+      "attaches_to": ["20_building_shell"],
+      "items": [
+        {"id": "plan2_base", "x": [-1.70, 1.60], "y": [-2.50, 2.50], "z": [7.32, 7.44], "note": "3.30 m x 5.00 m x 0.12 m birch base slab sitting flush on roof_deck z = 7.32; 0.60 m clear gap from 40_plan_1f."},
+        {"id": "plan2_outer_walls", "x": [-1.70, 1.60], "y": [-2.50, 2.50], "z": [7.44, 8.62], "wall_thickness": 0.12, "cutouts": [
+          {"wall": "front", "x": [-1.40, -0.25], "z": [7.68, 8.58]},
+          {"wall": "front", "x": [0.15, 1.30], "z": [7.68, 8.58]},
+          {"wall": "rear", "x": [-1.35, -0.45], "z": [7.68, 8.58]},
+          {"wall": "rear", "x": [0.35, 1.25], "z": [7.68, 8.58]}
+        ], "note": "1.18 m tall cutaway perimeter walls with 4 crisp window cutouts."},
+        {"id": "plan2_partitions", "count": 6, "z": [7.44, 8.58], "wall_thickness": 0.08, "segments": [
+          {"id": "p2_south_cross", "x": [-1.58, 1.48], "y": [-0.78, -0.70], "door_gap_x": [-0.45, 0.15]},
+          {"id": "p2_south_split", "x": [-0.09, -0.01], "y": [-2.38, -0.78]},
+          {"id": "p2_north_cross", "x": [-1.58, 1.48], "y": [0.82, 0.90], "door_gap_x": [-0.45, 0.15]},
+          {"id": "p2_north_split", "x": [-0.09, -0.01], "y": [0.90, 2.38]},
+          {"id": "p2_hall_west", "x": [-0.62, -0.54], "y": [-0.70, 0.82]},
+          {"id": "p2_stair_wall", "x": [0.52, 0.60], "y": [-0.70, 0.82]}
+        ], "note": "6 orthogonal interior partition walls dividing 2 front rooms, central hallway, west studio bay, right stairwell bay, and 2 rear rooms."},
+        {"id": "plan2_stair_landing", "x": [0.60, 1.48], "y": [-0.55, 0.75], "z": [7.44, 8.30], "steps": 8, "note": "Matching miniature 2F stairwell opening with safety rail and upper steps."},
+        {"id": "plan2_trims_doors", "count": 6, "z": [7.44, 8.48], "note": "4 oak window frames on perimeter cutouts + 2 angled miniature open door leaves at the 2 main corridor door gaps."}
+      ]
+    },
+    "60_car": {
+      "what": "Compact boxy Nordic sedan parked facing -Y along the right driveway: rectilinear lower body with wheel arches, greenhouse cabin, grille/headlights, taillights, bumpers, side mirrors, and 4 wheels with rims.",
+      "envelope": {
+        "min": [5.50, -3.80, 0.80],
+        "max": [7.40, 0.70, 2.35]
+      },
+      "material": "warm sage-beige satin car paint, dark tinted cabin glass, matte black rubber tires & bumpers, brushed alloy rims, chrome grille",
+      "attaches_to": ["10_plinth"],
+      "items": [
+        {"id": "car_wheels", "count": 4, "radius": 0.31, "width": 0.20, "x_centres": [5.72, 7.18], "y_centres": [-2.85, -0.35], "z_centre": 1.11, "note": "4 wheels with multi-spoke alloy rims; tire bottom touches driveway at z = 1.11 - 0.31 = 0.80 exactly."},
+        {"id": "car_lower_body", "x": [5.62, 7.28], "y": [-3.68, 0.58], "z": [1.06, 1.66], "wheel_arch_radius": 0.36, "wheel_arch_depth": 0.24, "note": "Boxy rectilinear sedan body (4.26 m long x 1.66 m wide) with 4 cylindrical wheel-arch cutouts (r=0.36, depth=0.24) clearing all 4 tires by 0.05 m."},
+        {"id": "car_cabin", "x": [5.74, 7.16], "y": [-2.25, -0.15], "z": [1.66, 2.28], "note": "Slightly tapered boxy greenhouse cabin with A/B/C pillars and dark tinted glass."},
+        {"id": "car_bumpers_lights", "x": [5.60, 7.30], "y": [-3.76, 0.66], "z": [1.08, 1.56], "note": "Front/rear matte-black bumpers, slatted chrome grille & rectangular headlights at y = -3.72, red/amber taillights at y = 0.62."},
+        {"id": "car_side_mirrors", "count": 2, "x_ranges": [[5.50, 5.64], [7.26, 7.40]], "y": [-2.18, -2.02], "z": [1.66, 1.78], "note": "Left and right wing mirrors mounted at front cabin beltline (z=1.66), staying inside x in [5.50, 7.40]."}
+      ]
+    },
+    "70_tree": {
+      "what": "Tall slender Nordic silver birch tree rooted in the right sidewalk tree pit: tapered white-bark trunk with dark horizontal lenticel bands, 10 slender ascending branches, and airy layered green birch foliage clusters.",
+      "envelope": {
+        "min": [2.55, 1.35, 0.92],
+        "max": [6.80, 5.60, 11.00]
+      },
+      "material": "matte white birch bark with dark charcoal horizontal bands, warm brown twigs, layered fresh olive-green and sage-green birch leaf clusters",
+      "attaches_to": ["10_plinth"],
+      "items": [
+        {"id": "tree_soil_mound", "x": [3.40, 4.30], "y": [2.40, 3.30], "z": [0.92, 0.98], "note": "Subtle dark soil/moss bed sitting flush inside 10_plinth tree_pit_frame at z = 0.92."},
+        {"id": "birch_trunk", "x_centre": 3.85, "y_centre": 2.85, "z": [0.92, 8.60], "r_bottom": 0.16, "r_top": 0.04, "note": "Slender gently tapered silver-birch trunk rising 7.68 m straight from pit center (3.85, 2.85)."},
+        {"id": "birch_branches", "count": 10, "z_attach": [3.80, 8.60], "z": [3.80, 10.50], "r_max_local": 1.05, "note": "10 slender upward-angled branches radiating from trunk between z = 3.80 and z = 8.60, reaching tips up to z = 10.50 within radial reach 1.05 m (x in [2.80, 4.90], y in [1.80, 3.90])."},
+        {"id": "birch_canopy", "count": 48, "z": [3.90, 10.85], "cluster_radius_max": 0.22, "note": "48 airy clusters of small stylized birch leaves anchored directly on branches (max cluster radius 0.22 m -> x >= 2.58, y >= 1.58, z <= 10.85), strictly inside 70_tree envelope with 0.08 m clearance to building."}
+      ]
+    }
+  },
+  "interfaces": {
+    "plinth_to_building": "10_plinth builds the flat upper pad at z = 0.92 for x in [-8.0, 2.50]. 20_building_shell starts its concrete foundation strip flush at z = 0.92.",
+    "building_to_facade_openings": "20_building_shell builds the front olive timber wall at y = -3.46 (clapboard face at y = -3.48) with rectangular cutouts for the front door (x in [-5.60, -4.30], z in [1.12, 3.68]), two GF windows (x in [-3.55, -0.85] and [-0.55, 2.15], z in [1.38, 3.68]), and three 2F windows (z in [4.75, 6.45]). 30_facade_openings builds all front window/door frames, mullions, glass, entry step (top z = 1.12), and wooden flowerbed (y in [-4.25, -3.48], top z = 1.36). Front frames occupy y in [-3.50, -3.41], seating 0.05 m into main_walls (-3.46). Envelopes share y in [-3.50, -3.41] by design.",
+    "building_to_rooftop_plans": "20_building_shell builds roof_deck_slab strictly flat at z = 7.32 inside the parapet well (inner clear opening x in [-6.30, 2.30], y in [-3.30, 3.30]; parapet top z = 7.56). 40_plan_1f (x in [-5.60, -2.30], y in [-2.50, 2.50]) and 50_plan_2f (x in [-1.70, 1.60], y in [-2.50, 2.50]) sit flush on z = 7.32 with 0.70 m X clearance and 0.80 m Y clearance from the parapet inner walls and 0.60 m gap between the two plans. Their envelopes share z in [7.32, 7.56] with 20_building_shell's outer parapet box by design.",
+    "plinth_to_car": "10_plinth builds the lowered driveway surface strictly at z = 0.80 for x in [5.20, 8.0]. 60_car's 4 tires rest at z = 0.80 (x in [5.50, 7.40], y in [-3.80, 0.70]). Envelopes share z in [0.80, 0.92] with 10_plinth's overall bounding box because the sidewalk at x <= 5.20 is 0.12 m higher than the driveway.",
+    "plinth_to_tree": "10_plinth builds tree_pit_frame at x in [3.35, 4.35], y in [2.35, 3.35], top at z = 0.92 inside a cutout in sidewalk_pavers. 70_tree roots its soil mound and birch trunk at (3.85, 2.85, 0.92) and stays strictly at x >= 2.58 (clearing 20_building_shell at x = 2.50 by 0.08 m) and y >= 1.58 (clearing 60_car at y = 0.70 by 0.88 m)."
+  }
+}
