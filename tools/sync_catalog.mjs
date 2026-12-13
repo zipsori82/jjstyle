@@ -250,12 +250,12 @@ function main() {
   }
 
   if (DO_PUSH) {
-    const status = execFileSync("git", ["-C", AG_DIR, "status", "--porcelain", "catalog.json", "img/", "go/", "tools/"], { encoding: "utf8" }).trim();
+    const status = execFileSync("git", ["-C", AG_DIR, "status", "--porcelain", "catalog.json", "img/", "go/", "tools/sync_catalog.mjs"], { encoding: "utf8" }).trim();
     if (!status) {
-      log("Git clean for catalog/img/go/tools — nothing to push.");
+      log("Git clean for catalog/img/go — nothing to push.");
       return;
     }
-    execFileSync("git", ["-C", AG_DIR, "add", "catalog.json", "img/", "go/", "tools/"], { stdio: "inherit" });
+    execFileSync("git", ["-C", AG_DIR, "add", "catalog.json", "img/", "go/", "tools/sync_catalog.mjs"], { stdio: "inherit" });
     execFileSync("git", ["-C", AG_DIR, "commit", "-m", `자동 동기화: 날개 코디북 최신 반영 (${sortedLooks.length} LOOKs · ${totalLinks}종)`], { stdio: "inherit" });
     execFileSync("git", ["-C", AG_DIR, "push", "origin", "main"], { stdio: "inherit" });
     log("GitHub Pages push complete -> https://zipsori82.github.io/jjstyle/");
