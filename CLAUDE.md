@@ -14,4 +14,4 @@
    - `sync_catalog.mjs`가 `D:\날개\LOOK*`의 `tmp\links_*.json`에서 새 편 실물 상품 사진·가격·카테고리를 자동 추출하고 `img/look-NNN.jpg`·`go/NNN-X.html`을 보충해 `catalog.json`에 채운 뒤 GitHub Pages(`https://zipsori82.github.io/jjstyle/`)에 푸시한다(쿠팡 단축링크 클릭 0회).
 
 3. **매일 자동 채움 예약 작업 (보조 안전망)**:
-   - Windows 예약 작업 **`NalgaeJJStyleCatalogAutoSync`** 가 매일 **`09:30` · `17:30`**(공개 30분 전)에 `sync_catalog.mjs --push`를 자동 실행한다.
+   - Windows 예약 작업 **`NalgaeJJStyleCatalogAutoSync`** 가 매일 **`22:00`**(다음날 `10:00` 공개분 전일 저녁 10시 선업로드) · **`17:30`**(당일 `18:00` 공개분 30분 전)에 `sync_catalog.mjs --push`를 자동 실행한다.
