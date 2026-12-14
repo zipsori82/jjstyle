@@ -933,9 +933,11 @@
           </div>
 
           <div class="hf-items-col">
-            <div class="hf-items-list" id="hfItemsList"></div>
+            <div class="hf-items-list" id="hfItemsList">
+              <div style="padding:18px;text-align:center;font-size:12.5px;color:var(--mute);">대표 착장 상품 불러오는 중...</div>
+            </div>
             <div class="hf-foot">
-              <div class="hf-sum" id="hfSetSum">A코디 5종 합계 <strong>0원</strong></div>
+              <div class="hf-sum" id="hfSetSum">대표 코디 합계 <strong>불러오는 중</strong></div>
               <button class="hf-cta-btn" id="hfJumpShowroomBtn" type="button">전체 착장 해부하기 ↓</button>
             </div>
           </div>
@@ -1300,10 +1302,25 @@
       jumpBtn.onclick = () => selectLook(found.lookNo, true);
     }
 
-    // ── Load Production Catalog & Render All Sections ──
+    // ── Load Production Catalog & Render All Sections (no-store + live HTTPS fallback) ──
     async function initCatalog() {
-      const res = await fetch('catalog.json?v=20261214');
-      CATALOG = await res.json();
+      const bust = Math.floor(Date.now() / 60000);
+      const urls = [
+        `catalog.json?t=${bust}`,
+        `https://zipsori82.github.io/jjstyle/catalog.json?t=${bust}`
+      ];
+      let loaded = null;
+      for (const u of urls) {
+        try {
+          const res = await fetch(u, { cache: 'no-store' });
+          if (res.ok) { loaded = await res.json(); break; }
+        } catch (_) {}
+      }
+      if (!loaded || !Array.isArray(loaded.looks) || !loaded.looks.length) {
+        document.getElementById('hfItemsList').innerHTML = '<div style="padding:16px;text-align:center;font-size:12.5px;color:var(--mute);">상품 목록을 불러오지 못했습니다. 새로고침해 주세요.</div>';
+        return;
+      }
+      CATALOG = loaded;
 
       // Update Hero Featured Switcher dynamically with latest 3 LOOKs
       const top3 = CATALOG.looks.slice(0, 3);
@@ -1324,7 +1341,7 @@
 
       renderHeroFeatured(CATALOG.looks[0].lookNo, false);
       renderLookRibbon();
-      selectLook(CATALOG.looks[0].lookNo, false);
+      selectLook(CATALOG.looks[0].lookNo, false, false);
       renderLooksArchive();
       renderWinterArchive();
       renderAllItemsFinder();
