@@ -130,7 +130,10 @@ function parseLinksFromLookDir(lookNo, lookDir) {
     const goRel = `go/${lookNo}-${idx}.html`;
     ensureGoHtml(goRel, shortLink, label || fullName);
 
-    const group = String(x.group || x.outfit || "A").replace(/[^A-Za-z0-9]/g, "").slice(0, 2) || "A";
+    // 코디 글자: group/outfit 칸이 없으면 key("053-01a")의 장면 번호로 붙인다(01→A, 02→B …). 12/14 회장 지시 — 없으면 전부 A 한 묶음이 됐음.
+    const cutNo = Number((String(x.key || "").match(/^\d{3}-(\d{2})[a-z]/i) || [])[1] || 0);
+    const cutGroup = cutNo >= 1 && cutNo <= 26 ? String.fromCharCode(64 + cutNo) : "";
+    const group = String(x.group || x.outfit || cutGroup || "A").replace(/[^A-Za-z0-9]/g, "").slice(0, 2) || "A";
     items.push({
       group,
       groupTitle: unescHtml(x.groupTitle || ""),
