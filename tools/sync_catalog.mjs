@@ -121,7 +121,7 @@ function parseLinksFromLookDir(lookNo, lookDir) {
   for (const x of rawItems) {
     const shortLink = String(x.shortLink || x.shortUrl || x.url || x.link || "").trim();
     const img = String(x.img492 || x.rawImg || x.img || x.image || x.productImage || "").trim();
-    const price = Number(String(x.price || x.productPrice || 0).replace(/[^0-9]/g, "")) || 0;
+    const price = Number(String(x.salesPrice || x.price || x.productPrice || 0).replace(/[^0-9]/g, "")) || 0;
     const label = unescHtml(x.label || x.short || x.item || x.name || x.productName || "");
     const fullName = unescHtml(x.fullName || x.productName || x.title || label);
     if (!label && !fullName) continue;
@@ -187,11 +187,26 @@ function main() {
       const lookDir = path.join(NALGAE_DIR, dirName);
       const existing = byNo.get(lookNo);
 
-      // Only auto-ingest new LOOKs not yet in catalog.json (or existing LOOKs with 0 items)
-      if (existing && existing.items && existing.items.length > 0) continue;
+      // Auto-ingest new LOOKs not yet in catalog.json, OR backfill missing prices if any item has price === 0
+      const needsPriceBackfill = existing && existing.items && existing.items.length > 0 && existing.items.every((it) => !it.price || it.price <= 0);
+      if (existing && existing.items && existing.items.length > 0 && !needsPriceBackfill) continue;
 
       const parsedItems = parseLinksFromLookDir(lookNo, lookDir);
       if (!parsedItems || !parsedItems.length) continue;
+
+      if (needsPriceBackfill) {
+        const byGo = new Map(parsedItems.map((p) => [p.goHref, p]));
+        let filled = 0;
+        for (const it of existing.items) {
+          const m = byGo.get(it.goHref);
+          if (m && m.price > 0) { it.price = m.price; filled++; }
+        }
+        if (filled > 0) {
+          updatedLooks++;
+          log(`BACKFILLED PRICES: LOOK ${lookNo} (${filled}/${existing.items.length} items)`);
+        }
+        continue;
+      }
 
       // Ensure cover image exists in agelesslook/img/look-NNN.jpg
       const heroRel = `img/look-${lookNo}.jpg`;
