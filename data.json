@@ -1,6 +1,255 @@
 {
- "updatedAt": "2026-12-15T10:29:47.000Z",
+ "updatedAt": "2026-12-16T08:25:53.000Z",
  "videos": [
+  {
+   "id": "20261220-nalgae059",
+   "projectLookNo": 59,
+   "videoId": "",
+   "title": "브라운 무스탕에 와이드 팬츠, 어스톤 겨울룩",
+   "date": "2026-12-20",
+   "publishAt": "2026-12-20T18:00:00+09:00",
+   "privacy": "private",
+   "upcoming": true,
+   "thumb": "img/look-059.jpg",
+   "products": [
+    {
+     "group": "A",
+     "name": "[뮤트로고 서울] 여성 리버서블 양면 뽀글이 스웨이드 크롭 무스탕 보아 자켓",
+     "short": "다크브라운 무스탕 라이더 자켓",
+     "link": "https://link.coupang.com/a/jwAGUgnKUu",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "핫세이버 겨울 넥워머 뽀글이 고무줄 조절기 양털모양 방한 방풍 목토시 동절기 목도리, 1개, 아이보리",
+     "short": "크림 양털 넥워머",
+     "link": "https://link.coupang.com/a/jwAIG5BEAe",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "베이뮤 여성 니트 터틀넥 하이넥 목폴라",
+     "short": "블랙 하이넥 니트",
+     "link": "https://link.coupang.com/a/jwAKvciDnM",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "모즈모즈 남녀공용 투턱 와이드 기모 벌룬 스웨트팬츠",
+     "short": "차콜 와이드 팬츠",
+     "link": "https://link.coupang.com/a/jwAMgiNl9g",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "A",
+     "name": "라블 여성용 착화감 좋은 쿠션 클래식 로퍼",
+     "short": "다크브라운 가죽 로퍼",
+     "link": "https://link.coupang.com/a/jwAN1KZTsO",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "탱커스 여성용 블루종 밑단 밴딩 시어링 양털 무스탕 자켓 TX4JK024L0",
+     "short": "그레이브라운 무스탕 항공 자켓",
+     "link": "https://link.coupang.com/a/jwAPPxPyr6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "라쿤 폭스 터틀넥 니트티 홀가먼트 7컬러",
+     "short": "토프 니트 터틀넥",
+     "link": "https://link.coupang.com/a/jwARzZmAHQ",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "POMTOR 가을 겨울 여성 모직 통바지 하이웨이스트 루즈핏 모직 와이드 팬츠",
+     "short": "토프 와이드 울 슬랙스",
+     "link": "https://link.coupang.com/a/jwAToGlYzc",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "메르나뛰 자체제작 심플 민자 부드럽고 발편한 통굽 로퍼 키높이 청키 여성 단화 ME601",
+     "short": "블랙 청키 로퍼",
+     "link": "https://link.coupang.com/a/jwAU95jd48",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "B",
+     "name": "소라개모자 뉴스보이 캡 헌팅캡 팔각모 양모 뉴스 보이 회색 헤링본 플랫 영국 화가 모자 부드러운 가을 겨울 모자 팔각형 모자",
+     "short": "그레이 트위드 뉴스보이캡",
+     "link": "https://link.coupang.com/a/jwAWXnwsBU",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "세터 남녀공용 파로 오버 사이즈 부클 가디건 SA233MKC03",
+     "short": "세이지 그린 오버핏 울 가디건 자켓",
+     "link": "https://link.coupang.com/a/jwAYO6yBe8",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "WEIHAN 여성 가을 겨울 기모 후드집업 루즈핏 니트 아우터 캐주얼 데일리",
+     "short": "버건디 니트 후드(어깨 두름)",
+     "link": "https://link.coupang.com/a/jwA0B1TYpo",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "위드후이린 여성용 나나 옆핀턱 와이드 트레이닝 밴딩 팬츠",
+     "short": "버건디 와이드 팬츠",
+     "link": "https://link.coupang.com/a/jwA2snpo6K",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "슈즈앤 여성용 베이직 스퀘어 삭스 스웨이드 앵클 부츠 SN518",
+     "short": "베이지 스웨이드 앵클부츠",
+     "link": "https://link.coupang.com/a/jwA4etCMs8",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "C",
+     "name": "여성 미니 토트백 데일리 숄더백 PU 가죽 핸드백 심플 감성 가방 4컬러",
+     "short": "버건디 가죽 숄더백",
+     "link": "https://link.coupang.com/a/jwB9nG1FDh",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "폴햄 남녀공용 무브 다운 후드 롱 패딩 PHF4JP1790",
+     "short": "차콜 오버핏 롱패딩",
+     "link": "https://link.coupang.com/a/jwA65pguBg",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "오버나인 여자 여성용 겨울용 목폴라 꽈배기 케이블 폴라 니트",
+     "short": "다크브라운 꽈배기 터틀넥 니트",
+     "link": "https://link.coupang.com/a/jwA8SPIHca",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "스멜모리 여성 루즈핏 와이드 레그 코듀로이 골덴 팬츠",
+     "short": "다크브라운 코듀로이 벌룬 팬츠",
+     "link": "https://link.coupang.com/a/jwBaFCtEtM",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "올더무드 코지시크 울 니트 레그워머 발토시",
+     "short": "그레이 니트 레그워머",
+     "link": "https://link.coupang.com/a/jwBcpmFvB6",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "D",
+     "name": "착한구두 여성용 샌더슨 페니 로퍼 LFSDR3g140",
+     "short": "다크브라운 스웨이드 플랫폼 로퍼",
+     "link": "https://link.coupang.com/a/jwBBFTrb7k",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "엘라누아르 여성 하이넥 퍼 니트 베스트 루즈핏 롱기장 민소매 레이어드 상의",
+     "short": "다크 올리브 퍼 베스트",
+     "link": "https://link.coupang.com/a/jwBfaycWaq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "라오농 여성용 가을겨울 터틀넥 도톰 루즈핏 니트 앙고라 스웨터25dgah12LL",
+     "short": "화이트 니트 터틀넥(오버핏)",
+     "link": "https://link.coupang.com/a/jwBgSxPIWW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "아우라큐 원턱 와이드밴딩조거팬츠 기모 쭈리 밴딩팬츠 소세지바지 빅사이즈 남여공용",
+     "short": "차콜 벌룬 조거 와이드 팬츠",
+     "link": "https://link.coupang.com/a/jwBiD1BynI",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "울룰루카타 천연소가죽 클래식 양털 방한 겨울 털슬리퍼",
+     "short": "크림 양털 플랫폼 슬리퍼부츠",
+     "link": "https://link.coupang.com/a/jwBkqfmoSW",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "E",
+     "name": "굿올라이프 골지 니트 비니 남자 여자 커플 무지 패션 겨울 숏비니",
+     "short": "화이트 니트 비니",
+     "link": "https://link.coupang.com/a/jwBR1fhfMa",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "[백화점출고] 양털 카라 스웨이드 밴딩 점퍼 (GQAJP001F)",
+     "short": "카멜 크롭 유틸리티 자켓(퍼 칼라)",
+     "link": "https://link.coupang.com/a/jwBne10xFY",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "여성용 미니 퀼팅 체인 크로스백",
+     "short": "베이지 퀼팅 체인 크로스백",
+     "link": "https://link.coupang.com/a/jwBoYRAMhw",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "위드후이린 여성용 에스더 백 포켓 포인트 빈티지 워싱 와이드 일자 코튼 데님 팬츠",
+     "short": "워싱 베이지그레이 와이드 카고 데님",
+     "link": "https://link.coupang.com/a/jwBqHNxDoq",
+     "sub": null,
+     "soldout": false
+    },
+    {
+     "group": "F",
+     "name": "AREVI 겨울 여성 워커 신형 패션 스트랩 지퍼 기모 키높이 통굽 미끄럼 방지 부츠",
+     "short": "베이지 레이스업 청키 부츠",
+     "link": "https://link.coupang.com/a/jwBsqJUoiy",
+     "sub": null,
+     "soldout": false
+    }
+   ],
+   "lookNo": "059",
+   "issueNo": 10,
+   "issueStart": 1797174000000,
+   "issueLabel": "12/14~12/20"
+  },
   {
    "id": "20261219-nalgae057",
    "projectLookNo": 57,
