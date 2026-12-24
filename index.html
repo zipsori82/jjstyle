@@ -333,6 +333,13 @@
     .hf-items-list {
       display: flex; flex-direction: column; gap: 7px;
     }
+    /* 영상 속 주인공 상품 (2026-12-24) */
+    .star-item { display: flex; gap: 16px; align-items: center; margin: 0 0 14px; padding: 14px; border: 2px solid var(--accent); border-radius: 16px; background: var(--accent-soft); color: inherit; text-decoration: none; }
+    .star-item img { width: 116px; height: 116px; object-fit: cover; border-radius: 12px; flex: none; background: #fff; }
+    .star-note { margin: -4px 4px 16px; font-size: 12px; line-height: 1.5; color: var(--mute); }
+    .star-item b { display: block; font-size: 19px; line-height: 1.35; margin: 3px 0 5px; word-break: keep-all; }
+    .star-item small { font-size: 12.5px; font-weight: 700; color: var(--accent); }
+    .star-item .star-buy { display: inline-block; margin-top: 9px; padding: 10px 16px; border-radius: 999px; background: var(--accent); color: var(--bg, #fff); font-size: 14px; font-weight: 800; }
     .hf-item-row {
       display: grid;
       grid-template-columns: 50px minmax(0, 1fr) auto;
@@ -864,6 +871,8 @@
   </header>
 
   <div class="container" id="top">
+    <!-- 방금 본 영상 속 그 옷 (주인공 상품이 있는 최신 공개 편) -->
+    <div id="topStar"></div>
     <!-- HERO SECTION -->
     <section class="hero-wrap">
       <div class="hero-copy">
@@ -950,9 +959,9 @@
       <span>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 사진 속 모델은 AI 가상 모델이며, 의류·잡화는 실제 판매 상품입니다(가격·재고는 판매처 사정에 따라 변동 가능).</span>
       <div class="sns-row">
         <a href="https://www.youtube.com/@jjstyle-eq5nr" target="_blank" rel="noopener">YOUTUBE ↗</a>
-        <a href="https://www.instagram.com/agelesslook.kr" target="_blank" rel="noopener">INSTAGRAM ↗</a>
-        <a href="https://www.threads.com/@agelesslook.kr" target="_blank" rel="noopener">THREADS ↗</a>
-        <a href="https://www.tiktok.com/@.agelesslook.kr" target="_blank" rel="noopener">TIKTOK ↗</a>
+        <a href="https://www.instagram.com/jjstyle8245/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+        <a href="https://www.threads.com/@jjstyle8245" target="_blank" rel="noopener">THREADS ↗</a>
+        <a href="https://www.tiktok.com/@atarynapp" target="_blank" rel="noopener">TIKTOK ↗</a>
       </div>
     </div>
 
@@ -1010,6 +1019,7 @@
             </div>
           </div>
 
+          <div id="showroomStar"></div>
           <div class="prod-grid" id="showroomProdGrid"></div>
         </div>
       </div>
@@ -1286,7 +1296,7 @@
       document.getElementById('hfSetSum').innerHTML = `${esc(firstGroupCode)}코디 ${top5.length}종 합계 <strong>${fmtWon(sum5)}</strong>`;
 
       const listEl = document.getElementById('hfItemsList');
-      listEl.innerHTML = top5.map((it) => `
+      listEl.innerHTML = starItemHtml(found) + top5.filter(it => it.goHref !== found.hero?.goHref).map((it) => `
         <a class="hf-item-row" href="${esc(relPath(it.goHref))}" target="_blank" rel="noopener sponsored">
           <img src="${esc(it.img)}" alt="${esc(it.label)}" loading="eager" onerror="this.src='${esc(heroSrc)}'" />
           <div class="hf-it-info">
@@ -1323,10 +1333,13 @@
       CATALOG = loaded;
 
       // Update Hero Featured Switcher dynamically with latest 3 LOOKs
-      const top3 = CATALOG.looks.slice(0, 3);
+      // 예약만 된 편이 아니라 이미 공개된 편부터(손님이 방금 본 영상)
+      const open3 = CATALOG.looks.filter(l => l.videoId).slice(0, 3);
+      const top3 = open3.length ? open3 : CATALOG.looks.slice(0, 3);
+      const firstLook = top3.find(l => l.hero) || top3[0];
       const sw = document.getElementById('heroFeaturedSwitcher');
-      sw.innerHTML = top3.map((l, i) => `
-        <button class="hf-sw-btn ${i === 0 ? 'active' : ''}" type="button" data-hflook="${esc(l.lookNo)}">LOOK ${esc(l.lookNo)}</button>
+      sw.innerHTML = top3.map((l) => `
+        <button class="hf-sw-btn ${l === firstLook ? 'active' : ''}" type="button" data-hflook="${esc(l.lookNo)}">LOOK ${esc(l.lookNo)}</button>
       `).join('');
       sw.querySelectorAll('[data-hflook]').forEach(btn => {
         btn.addEventListener('click', () => renderHeroFeatured(btn.dataset.hflook, true));
@@ -1339,9 +1352,11 @@
       animateCounter(document.getElementById('kpiLinks'), CATALOG.totalLinks.toLocaleString('ko-KR'));
       animateCounter(document.getElementById('kpiMinPrice'), minAll.toLocaleString('ko-KR') + '원~');
 
-      renderHeroFeatured(CATALOG.looks[0].lookNo, false);
+      const topStar = starItemHtml(firstLook);
+      document.getElementById('topStar').innerHTML = topStar && topStar + '<p class="star-note">쿠팡 파트너스 활동으로 일정액의 수수료를 받습니다. 영상 속 모델은 AI이며, 실제 색·핏은 상품 사진으로 확인해 주세요.</p>';
+      renderHeroFeatured(firstLook.lookNo, false);
       renderLookRibbon();
-      selectLook(CATALOG.looks[0].lookNo, false, false);
+      selectLook(firstLook.lookNo, false, false);
       renderLooksArchive();
       renderWinterArchive();
       renderAllItemsFinder();
@@ -1461,9 +1476,34 @@
           : `<strong>${esc(currentGroup)}코디</strong> ${shown.length}종 한 벌 풀착장 합계: <strong>${fmtWon(shownSum)}</strong>`;
 
       const grid = document.getElementById('showroomProdGrid');
+      document.getElementById('showroomStar').innerHTML = starItemHtml(currentLook);
       grid.innerHTML = shown.map((it, idx) => renderProductCardHtml(it, currentLook.lookNo, idx + 1)).join('');
       attach3DTilt(grid);
     }
+
+    // 영상 속 주인공 상품: catalog.json 의 look.hero(goHref)가 가리키는 상품 하나를 크게
+    function starItemHtml(look) {
+      const it = look.hero && look.items.find(x => x.goHref === look.hero.goHref);
+      if (!it) return '';
+      return `
+        <a class="star-item" href="${esc(relPath(it.goHref))}" target="_blank" rel="noopener sponsored">
+          <img src="${esc(it.img)}" alt="${esc(it.label)}" onerror="this.src='img/look-${esc(look.lookNo)}.jpg'" />
+          <span>
+            <small>영상 속 그 옷 · LOOK ${esc(look.lookNo)}</small>
+            <b>${esc(look.hero.item || it.label)}</b>
+            <span>${fmtWon(it.price)}</span><br />
+            <span class="star-buy">쿠팡에서 보기 →</span>
+          </span>
+        </a>`;
+    }
+
+    // 상품·영상 누름 세기 (통계 코드가 없으면 아무 일도 안 함)
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href]');
+      if (!a || typeof window.gtag !== 'function') return;
+      const m = /go\/(\d{3})-(\d+)\.html/.exec(a.getAttribute('href'));
+      if (m) window.gtag('event', 'product_click', { look: m[1], item: `${m[1]}-${m[2]}`, star: a.classList.contains('star-item') ? 'yes' : 'no' });
+    });
 
     function renderProductCardHtml(it, lookNo, idx) {
       const payload = encodeURIComponent(JSON.stringify({ ...it, lookNo }));

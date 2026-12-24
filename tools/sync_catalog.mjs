@@ -253,6 +253,22 @@ function main() {
     }
   }
 
+  // 3. 영상 속 주인공 상품(LOOKNNN/hero.json, '옷 하나로 여러 벌' 편)을 카드 맨 위에 크게 보이게 연결
+  for (const [no, look] of byNo) {
+    const dir = path.join(NALGAE_DIR, `LOOK${no}`);
+    if (look.hero || !fs.existsSync(path.join(dir, "hero.json"))) continue;
+    try {
+      const h = JSON.parse(fs.readFileSync(path.join(dir, "hero.json"), "utf8"));
+      const raw = JSON.parse(fs.readFileSync(path.join(dir, "tmp", `links_${no}.json`), "utf8"));
+      const link = (Array.isArray(raw) ? raw.find((x) => x.key === h.key) : raw[h.key])?.shortLink;
+      const it = link && look.items.find((x) => fs.readFileSync(path.join(AG_DIR, x.goHref), "utf8").includes(`"${link}"`));
+      if (!it) { log(`WARN hero LOOK ${no}: ${h.key} 상품이 카드에 없음`); continue; }
+      look.hero = { goHref: it.goHref, item: h.item };
+      updatedLooks++;
+      log(`HERO ITEM: LOOK ${no} -> ${it.goHref} (${h.item})`);
+    } catch (e) { log(`WARN hero LOOK ${no}: ${e.message}`); }
+  }
+
   const sortedLooks = [...byNo.values()].sort((a, b) => Number(b.lookNo) - Number(a.lookNo));
   const totalLinks = sortedLooks.reduce((s, l) => s + (l.items ? l.items.length : 0), 0);
 
