@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T04:36:48.202Z",
+ "updatedAt": "2026-12-24T09:10:07.271Z",
  "videos": [
   {
    "id": "20261225-nalgae069",
@@ -550,12 +550,12 @@
   {
    "id": "20261224-nalgae067",
    "projectLookNo": 67,
-   "videoId": "",
+   "videoId": "h8MgJH-XOGk",
    "title": "브라운 롱코트에 와이드 데님, 겨울 커피 산책룩",
    "date": "2026-12-24",
    "publishAt": "2026-12-24T18:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-067.jpg",
    "products": [
     {
