@@ -163,9 +163,9 @@ function main() {
   if (fs.existsSync(DATA_JSON_PATH)) {
     try {
       const agData = JSON.parse(fs.readFileSync(DATA_JSON_PATH, "utf8"));
-      const arr = Array.isArray(agData) ? agData : (agData.looks || agData.projects || []);
+      const arr = Array.isArray(agData) ? agData : (agData.videos || agData.looks || agData.projects || []);
       for (const row of arr) {
-        const no = String(row.lookNo || row.no || "").replace(/[^0-9]/g, "").padStart(3, "0");
+        const no = String(row.lookNo || row.projectLookNo || row.no || "").replace(/[^0-9]/g, "").padStart(3, "0");
         if (!no || no === "000") continue;
         const existing = byNo.get(no);
         const vid = row.videoId || (row.yt && String(row.yt).match(/([A-Za-z0-9_-]{11})/)?.[1]) || "";
