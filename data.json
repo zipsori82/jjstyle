@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:28:05.125Z",
+ "updatedAt": "2026-12-25T10:35:29.248Z",
  "videos": [
   {
    "id": "20261226-nalgae071",
@@ -718,12 +718,12 @@
   {
    "id": "20261225-nalgae069",
    "projectLookNo": 69,
-   "videoId": "",
+   "videoId": "085RChZqteE",
    "title": "크롭 재킷에 터틀넥, 롱스커트와 데님 겨울 데일리룩",
    "date": "2026-12-25",
    "publishAt": "2026-12-25T18:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-069.jpg",
    "products": [
     {
