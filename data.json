@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:34:14.000Z",
+ "updatedAt": "2026-12-25T03:28:05.125Z",
  "videos": [
   {
    "id": "20261226-nalgae071",
@@ -927,12 +927,12 @@
   {
    "id": "20261225-nalgae068",
    "projectLookNo": 68,
-   "videoId": "",
+   "videoId": "WaC3tE5yld0",
    "title": "베이지 니트에 블랙 와이드 팬츠, 카페 가는 겨울 데일리룩",
    "date": "2026-12-25",
    "publishAt": "2026-12-25T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-068.jpg",
    "products": [
     {
