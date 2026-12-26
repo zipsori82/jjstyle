@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-26T01:10:05.952Z",
+ "updatedAt": "2026-12-26T09:10:12.665Z",
  "videos": [
   {
    "id": "20261226-nalgae071",
    "projectLookNo": 71,
-   "videoId": "",
+   "videoId": "28qXsRJKEgA",
    "title": "그레이 니트에 데님 스커트, 카페 가는 겨울 데일리룩",
    "date": "2026-12-26",
    "publishAt": "2026-12-26T18:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-071.jpg",
    "products": [
     {
