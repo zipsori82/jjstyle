@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:35:29.248Z",
+ "updatedAt": "2026-12-26T01:10:05.952Z",
  "videos": [
   {
    "id": "20261226-nalgae071",
@@ -253,12 +253,12 @@
   {
    "id": "20261226-nalgae070",
    "projectLookNo": 70,
-   "videoId": "",
+   "videoId": "Lei20oR9YTU",
    "title": "그레이 롱코트에 와이드 슬랙스, 프렌치 겨울 데일리룩",
    "date": "2026-12-26",
    "publishAt": "2026-12-26T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-070.jpg",
    "products": [
     {
