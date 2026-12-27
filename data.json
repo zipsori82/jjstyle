@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:00:27.000Z",
+ "updatedAt": "2026-12-27T09:10:11.909Z",
  "videos": [
   {
    "id": "20261228-nalgae075",
@@ -422,12 +422,12 @@
   {
    "id": "20261228-nalgae073",
    "projectLookNo": 73,
-   "videoId": "",
+   "videoId": "rDoym9ax1r4",
    "title": "배럴 데님에 블랙 롱패딩 조끼, 겨울 청바지 여섯 벌",
    "date": "2026-12-28",
    "publishAt": "2026-12-28T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-073.jpg",
    "products": [
     {
@@ -679,12 +679,12 @@
   {
    "id": "20261227-nalgae072",
    "projectLookNo": 72,
-   "videoId": "",
+   "videoId": "DtDHRYJzCKw",
    "title": "브라운 퍼 자켓 코디, 하나로 여섯 벌 입는 법",
    "date": "2026-12-27",
    "publishAt": "2026-12-27T18:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-072.jpg",
    "products": [
     {
