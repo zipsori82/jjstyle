@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:22:40.000Z",
+ "updatedAt": "2026-12-28T09:10:06.391Z",
  "videos": [
   {
    "id": "20261229-nalgae077",
@@ -422,12 +422,12 @@
   {
    "id": "20261228-nalgae075",
    "projectLookNo": 75,
-   "videoId": "",
+   "videoId": "47SqkZAJwr0",
    "title": "50대 겨울 코디 여섯 벌, 롱코트부터 가죽 재킷까지",
    "date": "2026-12-28",
    "publishAt": "2026-12-28T18:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-075.jpg",
    "products": [
     {
