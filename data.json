@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:10:06.391Z",
+ "updatedAt": "2026-12-29T07:08:12.804Z",
  "videos": [
   {
    "id": "20261229-nalgae077",
@@ -245,12 +245,12 @@
   {
    "id": "20261229-nalgae076",
    "projectLookNo": 76,
-   "videoId": "",
+   "videoId": "497ASHEDDEY",
    "title": "블루 와이드 데님 팬츠 코디, 하나로 여섯 벌 입는 법",
    "date": "2026-12-29",
    "publishAt": "2026-12-29T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-076.jpg",
    "products": [
     {
