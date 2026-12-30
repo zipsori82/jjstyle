@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:33:04.000Z",
+ "updatedAt": "2026-12-30T04:15:19.874Z",
  "videos": [
   {
    "id": "20261230-nalgae079",
@@ -229,12 +229,12 @@
   {
    "id": "20261230-nalgae078",
    "projectLookNo": 78,
-   "videoId": "",
+   "videoId": "o2CU7ibaySM",
    "title": "블랙 레더 자켓 코디, 하나로 여섯 벌 입는 법",
    "date": "2026-12-30",
    "publishAt": "2026-12-30T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-078.jpg",
    "products": [
     {
