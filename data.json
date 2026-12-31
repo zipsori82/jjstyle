@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:10:06.356Z",
+ "updatedAt": "2026-12-31T03:42:50.605Z",
  "videos": [
   {
    "id": "20261231-nalgae081",
@@ -261,12 +261,12 @@
   {
    "id": "20261231-nalgae080",
    "projectLookNo": 80,
-   "videoId": "",
+   "videoId": "NeQqN-96bsQ",
    "title": "롱스커트 코디, 다리 길어 보이게 입는 법 3가지",
    "date": "2026-12-31",
    "publishAt": "2026-12-31T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-080.jpg",
    "products": [
     {
