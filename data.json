@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:31:09.000Z",
+ "updatedAt": "2027-01-01T03:46:56.790Z",
  "videos": [
   {
    "id": "20270101-nalgae083",
@@ -269,12 +269,12 @@
   {
    "id": "20270101-nalgae082",
    "projectLookNo": 82,
-   "videoId": "",
+   "videoId": "nHy1sacVj30",
    "title": "롱코트 코디, 파묻혀 보이지 않게 입는 법 3가지",
    "date": "2027-01-01",
    "publishAt": "2027-01-01T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-082.jpg",
    "products": [
     {
