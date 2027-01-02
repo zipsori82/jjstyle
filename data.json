@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:48:46.000Z",
+ "updatedAt": "2027-01-02T01:10:05.529Z",
  "videos": [
   {
    "id": "20270102-nalgae085",
@@ -389,12 +389,12 @@
   {
    "id": "20270102-nalgae084",
    "projectLookNo": 84,
-   "videoId": "",
+   "videoId": "5hwhauvxvJI",
    "title": "가디건 코디, 밋밋하지 않게 입는 법 3가지",
    "date": "2027-01-02",
    "publishAt": "2027-01-02T10:00:00+09:00",
-   "privacy": "private",
-   "upcoming": true,
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-084.jpg",
    "products": [
     {
